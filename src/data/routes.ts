@@ -56,7 +56,8 @@ export type RouteKey =
   | 'blogTomarCouventFr'
   | 'blogBeachesPombal'
   | 'blogPlagesAtlantiquePombal'
-  | 'blogZwemmenPombal';
+  | 'blogZwemmenPombal'
+  | 'blogObidosVilaNatal';
 
 export const LOCALE_CODES: LocaleCode[] = ['en', 'pt', 'nl', 'fr'];
 
@@ -292,6 +293,9 @@ export const ROUTE_GROUPS: Record<RouteKey, Partial<Record<LocaleCode, string>>>
   },
   blogZwemmenPombal: {
     nl: '/nl/blog/zwemmen-bij-pombal-zee-of-rivier-stranden-gezinnen/',
+  },
+  blogObidosVilaNatal: {
+    pt: '/pt/blog/obidos-vila-natal-2026-desde-pombal/',
   },
 };
 

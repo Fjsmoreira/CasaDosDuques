@@ -1,0 +1,167 @@
+---
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import CTASection from '../../../components/CTASection.astro';
+
+const canonicalUrl = 'https://casadosduques.pt/pt/blog/obidos-vila-natal-2026-desde-pombal/';
+const schema = {
+  '@context': 'https://schema.org',
+  '@graph': [
+    {
+      '@type': 'Article',
+      headline: 'Óbidos Vila Natal 2026: horários, preços e como visitar desde Pombal',
+      description: 'O Óbidos Vila Natal 2026 corre de 27 de novembro de 2026 a 3 de janeiro de 2027, com o tema Pinocchio e o mundo das Marionetas. Fica a 110,9 km da Casa dos Duques, em Abiul: 81 minutos de carro. Bilhete geral 12 €, criança 8 €, encerrado a 25 de dezembro e 1 de janeiro.',
+      author: { '@type': 'Person', name: 'Casa dos Duques' },
+      datePublished: '2026-12-01',
+      dateModified: '2026-12-01',
+      image: 'https://casadosduques.pt/images/airbnb/2f21c46e-f9c5-41eb-9b22-264e8158eb9b.jpeg',
+      publisher: { '@type': 'Organization', name: 'Casa dos Duques' },
+      mainEntityOfPage: { '@type': 'WebPage', '@id': canonicalUrl },
+    },
+    {
+      '@type': 'BreadcrumbList',
+      itemListElement: [
+        { '@type': 'ListItem', position: 1, name: 'Início', item: 'https://casadosduques.pt/pt/' },
+        { '@type': 'ListItem', position: 2, name: 'Blogue', item: 'https://casadosduques.pt/pt/blog/' },
+        { '@type': 'ListItem', position: 3, name: 'Óbidos Vila Natal 2026 desde Pombal', item: canonicalUrl },
+      ],
+    },
+    {
+      '@type': 'Event',
+      name: 'Óbidos Vila Natal 2026',
+      startDate: '2026-11-27',
+      endDate: '2027-01-03',
+      eventStatus: 'https://schema.org/EventScheduled',
+      eventAttendanceMode: 'https://schema.org/OfflineEventAttendanceMode',
+      location: {
+        '@type': 'Place',
+        name: 'Cerca do Castelo de Óbidos',
+        address: { '@type': 'PostalAddress', addressLocality: 'Óbidos', addressRegion: 'Leiria', addressCountry: 'PT' },
+      },
+      offers: {
+        '@type': 'AggregateOffer',
+        priceCurrency: 'EUR',
+        lowPrice: 8,
+        highPrice: 12,
+        availability: 'https://schema.org/InStock',
+        url: 'https://obidos.bol.pt/',
+      },
+    },
+  ],
+};
+---
+<BaseLayout
+  title="Óbidos Vila Natal 2026 desde Pombal: horários, preços e distância"
+  description="Óbidos Vila Natal 2026, de 27 de novembro a 3 de janeiro: 110,9 km e 81 minutos desde Abiul, bilhete geral 12 €, criança 8 €, encerrado a 25 de dezembro e 1 de janeiro. Horários reais, sessões, o que ver e como encaixar no dia."
+  canonical="/pt/blog/obidos-vila-natal-2026-desde-pombal/"
+  locale="pt"
+  schema={schema}
+>
+  <article class="max-w-3xl mx-auto px-4 py-12">
+    <div class="mb-8">
+      <div class="flex items-center gap-2 text-sm text-muted font-body mb-4">
+        <span class="bg-stone-100 text-wood-700 px-3 py-1">Natal</span>
+        <span>Dezembro 2026</span>
+        <span>&middot; 8 min de leitura</span>
+      </div>
+      <h1 class="leading-tight mb-4">Óbidos Vila Natal 2026: como visitar desde Pombal</h1>
+      <p class="text-lg text-muted font-body">O <strong>Óbidos Vila Natal 2026</strong> decorre de <strong>27 de novembro de 2026 a 3 de janeiro de 2027</strong>, dentro das muralhas do castelo, com o tema <strong>Pinocchio e o mundo das Marionetas</strong>. Da Casa dos Duques, em Abiul, são <strong>110,9 km</strong> e cerca de <strong>81 minutos</strong> de carro pela A1 e pela A8. O <strong>bilhete geral custa 12 &euro;</strong>, o de criança (3&ndash;11 anos) <strong>8 &euro;</strong>, e o recinto está <strong>encerrado a 25 de dezembro e 1 de janeiro</strong>. Às sextas, sábados, domingos e feriados abre das <strong>10h00 às 21h00</strong>.</p>
+    </div>
+
+    <div class="text-muted leading-relaxed space-y-4 font-body">
+      <h2 class="mt-8 mb-3">O essencial em números</h2>
+      <div class="overflow-x-auto my-4">
+        <table class="w-full text-sm border-collapse">
+          <thead>
+            <tr class="bg-stone-100 text-left">
+              <th class="p-2 border border-stone-200">O quê</th>
+              <th class="p-2 border border-stone-200">Dados de 2026&ndash;27</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td class="p-2 border border-stone-200">Datas</td><td class="p-2 border border-stone-200">27 nov 2026 &ndash; 3 jan 2027</td></tr>
+            <tr><td class="p-2 border border-stone-200">Distância desde Abiul</td><td class="p-2 border border-stone-200">110,9 km &middot; 81 min</td></tr>
+            <tr><td class="p-2 border border-stone-200">Bilhete geral (&gt;12 anos)</td><td class="p-2 border border-stone-200">12 &euro;</td></tr>
+            <tr><td class="p-2 border border-stone-200">Bilhete criança (3&ndash;11)</td><td class="p-2 border border-stone-200">8 &euro;</td></tr>
+            <tr><td class="p-2 border border-stone-200">Estudante / sénior</td><td class="p-2 border border-stone-200">11 &euro;</td></tr>
+            <tr><td class="p-2 border border-stone-200">Encerrado</td><td class="p-2 border border-stone-200">25 dez e 1 jan</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h2 class="mt-8 mb-3">Horários ao detalhe (e a razão para não chegar tarde)</h2>
+      <p>O horário não é o mesmo todos os dias, e em dezembro a diferença entre um dia de semana e um sábado são três horas de recinto aberto:</p>
+      <ul class="list-disc pl-6 space-y-2">
+        <li><strong>Segunda a quinta-feira, de 30 de novembro a 17 de dezembro</strong> &mdash; 10h00 às 18h00</li>
+        <li><strong>Segunda a quinta-feira, de 21 a 30 de dezembro</strong> &mdash; 10h00 às 20h00</li>
+        <li><strong>Sextas, sábados, domingos e feriados, de 27 de novembro a 3 de janeiro</strong> &mdash; 10h00 às 21h00</li>
+        <li><strong>24 e 31 de dezembro</strong> &mdash; 10h00 às 17h00</li>
+        <li><strong>25 de dezembro e 1 de janeiro</strong> &mdash; encerrado</li>
+      </ul>
+      <p>As portas de entrada fecham <strong>uma hora antes</strong> do encerramento: às 17h00 num dia de semana de 30 de novembro a 17 de dezembro, às 19h00 nos dias de semana de 21 a 30 de dezembro e às 20h00 às sextas, sábados, domingos e feriados. A bilheteira da Porta da Vila abre uma hora antes da abertura e fecha duas horas antes do fim; a bilheteira junto ao recinto abre 30 minutos antes e fecha 1h30 antes. Traduzido: <strong>num sábado de dezembro, quem chega às 19h30 já não entra</strong>.</p>
+      <p>A visita é feita <strong>por sessões e com lotação limitada</strong>, e a organização recomenda comprar online antes de ir &mdash; a bilheteira física é o plano B, não o plano A. Na semana do Natal e no fim de semana de Ano Novo, os horários da tarde esgotam primeiro.</p>
+
+      <h2 class="mt-8 mb-3">Quanto custa, ao certo</h2>
+      <p>Os preços de 2026&ndash;27 são simples e não têm taxa escondida:</p>
+      <ul class="list-disc pl-6 space-y-2">
+        <li><strong>Bilhete geral</strong> (mais de 12 anos) &mdash; <strong>12 &euro;</strong></li>
+        <li><strong>Bilhete criança</strong> (3 aos 11 anos) &mdash; <strong>8 &euro;</strong></li>
+        <li><strong>Bilhete estudante</strong> (12 aos 25 anos, com comprovativo) &mdash; <strong>11 &euro;</strong></li>
+        <li><strong>Bilhete sénior</strong> (mais de 65 anos, com comprovativo) &mdash; <strong>11 &euro;</strong></li>
+        <li><strong>Bilhete para visitante com incapacidade igual ou superior a 60%</strong> &mdash; 6 &euro;, e 6 &euro; para o acompanhante (50% de desconto), com atestado</li>
+      </ul>
+      <p>Para uma família de dois adultos e duas crianças entre os 3 e os 11 anos, a conta fecha nos <strong>40 &euro;</strong> de entradas. Some-lhe o combustível do percurso de ida e volta (cerca de 222 km) e o dia inteiro fica ainda assim mais barato do que uma noite de hotel na costa no mesmo fim de semana.</p>
+
+      <h2 class="mt-8 mb-3">O que há lá dentro</h2>
+      <p>O recinto ocupa a <strong>cerca do castelo</strong>, ou seja, entra-se pela vila e sobe-se para dentro das muralhas: é essa a graça do evento, e é também o motivo pelo qual os acessos são apertados e a lotação é controlada. Em 2026 o fio condutor é o Pinocchio, e o programa distribui-se por várias áreas:</p>
+      <ul class="list-disc pl-6 space-y-2">
+        <li><strong>Mercado de Natal</strong> &mdash; bancas de artesanato e comida, em dois pontos do recinto</li>
+        <li><strong>Casa do Pai Natal</strong> e <strong>Oficina do Mestre</strong> &mdash; as duas paragens obrigatórias para quem viaja com crianças pequenas</li>
+        <li><strong>Mar Gelado</strong> &mdash; a pista de gelo do evento</li>
+        <li><strong>Teatro das Marionetas</strong> e <strong>Mostra de Bonecos de Santo Aleixo</strong> &mdash; espetáculos e uma exposição de títeres, ambos alinhados com o tema deste ano</li>
+        <li><strong>Carrossel Parisiense</strong>, <strong>Mini Roda Gigante</strong> e <strong>Estação do Comboio</strong> &mdash; as três atracções que fazem a alegria de quem tem menos de dez anos</li>
+        <li><strong>Bairro do Geppetto</strong>, <strong>Terra das Diversões</strong> e <strong>Reino da Fada</strong> &mdash; cenografia e jogos espalhados pelo percurso</li>
+        <li><strong>Praça da Alimentação</strong> &mdash; para quem quer jantar dentro do recinto em vez de descer à vila</li>
+      </ul>
+      <p>Conte com <strong>duas a três horas</strong> para percorrer tudo com crianças, mais o tempo dos espetáculos. Ao fim do dia, a vila iluminada por dentro das muralhas é metade do espetáculo &mdash; e é gratuita, porque a entrada na vila de Óbidos não se paga.</p>
+
+      <h2 class="mt-8 mb-3">Como chegar de Abiul e de Pombal</h2>
+      <p>O caminho mais rápido é <strong>A1 até Leiria, Circular Sul de Leiria e A8 até à saída 15 (Óbidos)</strong>: <strong>110,9 km</strong> e cerca de <strong>81 minutos</strong> desde Abiul. A partir de Pombal são <strong>101,2 km e 75 minutos</strong>. A alternativa sem portagens é subir pelo IC2 até Leiria e seguir pela EN8/N114 &mdash; mais lenta, mas útil para quem quer parar pelo caminho.</p>
+      <p>O estacionamento faz-se fora das muralhas e a entrada no recinto é a pé, pela <strong>Porta da Vila</strong>. Com crianças pequenas, isso significa duas coisas: carrinho de bebé ou mochila, não os dois; e sapatos que aguentem calçada irregular e, em dezembro, alguma chuva.</p>
+
+      <h2 class="mt-8 mb-3">Como encaixar o dia: Óbidos, vila e Nazaré</h2>
+      <p>A visita ao Vila Natal raramente justifica, sozinha, os 81 minutos de viagem. O dia faz-se em cadeia:</p>
+      <ul class="list-disc pl-6 space-y-2">
+        <li><strong>Manhã</strong> &mdash; chegar a Óbidos cedo, subir às muralhas e percorrer a Rua Direita antes de o recinto encher</li>
+        <li><strong>Almoço</strong> &mdash; na vila, ou já dentro do recinto na Praça da Alimentação</li>
+        <li><strong>Tarde</strong> &mdash; Vila Natal, com a luz a acender por volta das 17h00, que é quando o evento fica bonito</li>
+        <li><strong>Fim do dia</strong> &mdash; <strong>Nazaré fica a 42,5 km e 37 minutos</strong> de Óbidos, para quem quiser jantar peixe e ver o mar antes de regressar</li>
+      </ul>
+      <p>É um dia longo, mas é o tipo de dia que rende: sai-se de Abiul às 9h00 e volta-se à meia-noite com mercado de Natal, muralhas e Atlântico no mesmo roteiro.</p>
+
+      <h2 class="mt-8 mb-3">Se preferir um plano mais perto de casa</h2>
+      <p>Com 81 minutos de estrada para cada lado, o Vila Natal é o passeio mais distante do nosso mapa de inverno. Para os outros dias da estadia, há opções a menos de uma hora:</p>
+      <ul class="list-disc pl-6 space-y-2">
+        <li><a href="/pt/blog/conimbriga-ruinas-romanas-desde-pombal/" class="text-terracotta-500 hover:text-terracotta-600 underline">Conímbriga</a> &mdash; <strong>44,2 km, 38 minutos</strong>; museu coberto e ruínas, funciona bem com chuva, bilhete de 10 &euro;</li>
+        <li><a href="/pt/blog/castelo-de-leiria-visita-desde-pombal/" class="text-terracotta-500 hover:text-terracotta-600 underline">Castelo de Leiria</a> &mdash; <strong>47,5 km, 38 minutos</strong>, entrada de 2,10 &euro;, com horário de inverno até às 17h30;</li>
+        <li><strong>Coimbra</strong> &mdash; cerca de <strong>60 km e 46 minutos</strong>, para um dia inteiro de cidade;</li>
+        <li><a href="/pt/blog/mata-do-bucaco-visitar-desde-pombal/" class="text-terracotta-500 hover:text-terracotta-600 underline">Mata do Buçaco</a> &mdash; 85 km, 67 minutos, para quem quer floresta em vez de multidão.</li>
+      </ul>
+      <p>Uma nota que vale para todo o período: <strong>a 25 de dezembro e 1 de janeiro muitos museus e monumentos públicos estão fechados</strong>, e alguns reduzem horários na semana do Natal. Confirme sempre no site oficial antes de arrancar &mdash; incluindo o do Vila Natal, porque as sessões esgotam.</p>
+
+      <h2 class="mt-8 mb-3">Dormir em Abiul e fazer do Natal uma escapadinha</h2>
+      <p>A Casa dos Duques tem <strong>quatro quartos, cinco camas e três casas de banho</strong>, para <strong>até 8 hóspedes</strong> (6 adultos, 2 crianças e um bebé), com <a href="/pt/a-casa/" class="text-terracotta-500 hover:text-terracotta-600 underline">lareira na sala</a>, cozinha equipada, piscina e jardim. Em dezembro a piscina não é o argumento &mdash; a lareira é. E a cozinha resolve o jantar de 24 e de 25, quando metade dos restaurantes da região fecha.</p>
+      <p>Para uma família ou dois casais, duas noites em Abiul dão para o Vila Natal num dia, Conímbriga ou Coimbra no outro, e o regresso sem a pressa de uma viagem de ida e volta no mesmo dia. Veja os <a href="/pt/quartos/" class="text-terracotta-500 hover:text-terracotta-600 underline">quatro quartos</a>, o <a href="/pt/passeios/" class="text-terracotta-500 hover:text-terracotta-600 underline">mapa de passeios</a> e o <a href="/pt/guia/central-portugal/" class="text-terracotta-500 hover:text-terracotta-600 underline">guia do Centro de Portugal</a> para montar o resto do programa &mdash; e o <a href="/pt/o-que-fazer/" class="text-terracotta-500 hover:text-terracotta-600 underline">roteiro do que fazer perto da casa</a> para os dias de chuva.</p>
+    </div>
+
+    <div class="mt-8 p-6 bg-stone-100">
+      <p class="text-sm text-muted italic font-body">Fontes: &Oacute;bidos Vila Natal &mdash; site oficial obidosvilanatal.pt, p&aacute;ginas &ldquo;Hor&aacute;rios e Pre&ccedil;os&rdquo; e programa (datas 27/11/2026&ndash;03/01/2027, tema Pinocchio e o mundo das Marionetas, hor&aacute;rios por dia da semana, encerramento a 25/12 e 01/01, bilhetes 12 &euro; / 8 &euro; / 11 &euro; / 6 &euro;, entrada por sess&otilde;es e lota&ccedil;&atilde;o limitada, lista de atra&ccedil;&otilde;es), consultado a 01/12/2026. Dist&acirc;ncias e tempos de viagem calculados por estrada com OpenStreetMap/OSRM a partir de Abiul (39,8726; -8,5386) a 01/12/2026: Abiul&ndash;&Oacute;bidos 110,9 km / 81 min; &Oacute;bidos&ndash;Nazar&eacute; 42,5 km / 37 min. Pre&ccedil;os, hor&aacute;rios e datas mudam: confirme em obidosvilanatal.pt antes de comprar bilhete.</p>
+    </div>
+  </article>
+
+  <CTASection
+    title="Uma base com lareira a 81 minutos do Vila Natal"
+    subtitle="Quatro quartos, jardim e o Centro de Portugal à porta, em Abiul"
+    primaryCta={{ label: 'Reservar', href: '/pt/reserva/' }}
+    variant="terracotta"
+  />
+</BaseLayout>
