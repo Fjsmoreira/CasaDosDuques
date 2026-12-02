@@ -57,7 +57,8 @@ export type RouteKey =
   | 'blogBeachesPombal'
   | 'blogPlagesAtlantiquePombal'
   | 'blogZwemmenPombal'
-  | 'blogObidosVilaNatal';
+  | 'blogObidosVilaNatal'
+  | 'blogVliegveldPombal';
 
 export const LOCALE_CODES: LocaleCode[] = ['en', 'pt', 'nl', 'fr'];
 
@@ -296,6 +297,9 @@ export const ROUTE_GROUPS: Record<RouteKey, Partial<Record<LocaleCode, string>>>
   },
   blogObidosVilaNatal: {
     pt: '/pt/blog/obidos-vila-natal-2026-desde-pombal/',
+  },
+  blogVliegveldPombal: {
+    nl: '/nl/blog/vliegveld-lissabon-of-porto-naar-pombal/',
   },
 };
 

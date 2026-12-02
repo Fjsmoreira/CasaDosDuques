@@ -1,0 +1,199 @@
+---
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import CTASection from '../../../components/CTASection.astro';
+
+const canonicalUrl = 'https://casadosduques.pt/nl/blog/vliegveld-lissabon-of-porto-naar-pombal/';
+const schema = {
+  '@context': 'https://schema.org',
+  '@graph': [
+    {
+      '@type': 'Article',
+      headline: 'Van vliegveld naar Casa dos Duques: Lissabon of Porto? (173 vs 181 km)',
+      description:
+        'Lissabon en Porto liggen bijna even ver van Abiul: 172,7 km / 1 u 55 vanaf LIS en 180,7 km / 2 u 07 vanaf OPO, beide via de A1. Wat je moet weten over tol, huurauto, de trein naar Pombal en de laatste 11 kilometer naar het huis.',
+      author: { '@type': 'Person', name: 'Casa dos Duques' },
+      datePublished: '2026-12-02',
+      dateModified: '2026-12-02',
+      image: 'https://casadosduques.pt/images/house-exterior.jpg',
+      publisher: { '@type': 'Organization', name: 'Casa dos Duques' },
+      mainEntityOfPage: { '@type': 'WebPage', '@id': canonicalUrl },
+    },
+    {
+      '@type': 'BreadcrumbList',
+      itemListElement: [
+        { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://casadosduques.pt/nl/' },
+        { '@type': 'ListItem', position: 2, name: 'Blog', item: 'https://casadosduques.pt/nl/blog/' },
+        { '@type': 'ListItem', position: 3, name: 'Van vliegveld naar Pombal', item: canonicalUrl },
+      ],
+    },
+  ],
+};
+---
+
+<BaseLayout
+  title="Van vliegveld naar Casa dos Duques: Lissabon of Porto? (173 vs 181 km)"
+  description="Lissabon of Porto als aankomstluchthaven voor Pombal? LIS is 172,7 km / 1 u 55, OPO 180,7 km / 2 u 07 — bijna gelijk. Route via de A1, tol, huurauto, de trein naar Pombal en de laatste 11 km naar Abiul."
+  canonical="/nl/blog/vliegveld-lissabon-of-porto-naar-pombal/"
+  locale="nl"
+  schema={schema}
+>
+  <article class="max-w-3xl mx-auto px-4 py-12">
+    <div class="mb-8">
+      <div class="flex items-center gap-2 text-sm text-muted font-body mb-4">
+        <span class="bg-stone-100 text-wood-700 px-3 py-1">Reis &amp; aankomst</span>
+        <span>December 2026</span>
+        <span>&middot; 7 min lezen</span>
+      </div>
+      <h1 class="leading-tight mb-4">Van vliegveld naar Casa dos Duques: Lissabon of Porto?</h1>
+      <p class="text-lg text-muted font-body">
+        Het maakt voor de rit naar <a href="/nl/" class="text-terracotta-500 hover:text-terracotta-600 underline">Casa dos Duques</a>
+        bijna niets uit: vanaf <strong>Lissabon (LIS) is het 172,7 km en 1 uur 55</strong> naar Abiul, vanaf
+        <strong>Porto (OPO) 180,7 km en 2 uur 07</strong> &mdash; een verschil van 8 kilometer en 12 minuten.
+        Beide routes lopen via dezelfde snelweg, de A1, die Pombal op ongeveer kilometer 164 passeert.
+        Kies dus op <strong>vluchttijd en prijs</strong>, niet op afstand. Wie niet wil rijden, kan ook de trein
+        nemen: Pombal heeft een station aan de Linha do Norte, op <strong>11,3 km en 12 minuten</strong> van de voordeur.
+      </p>
+    </div>
+
+    <div class="text-muted leading-relaxed space-y-4 font-body">
+      <h2 class="mt-8 mb-3">De cijfers naast elkaar</h2>
+      <p>
+        Alle afstanden en rijtijden hieronder zijn vandaag opnieuw berekend met OpenStreetMap/OSRM vanaf het adres
+        van het huis in Abiul (39,8726 N / 8,5386 W) &mdash; dezelfde route die je navigatie neemt, zonder files.
+      </p>
+      <ul class="list-disc pl-6 space-y-2">
+        <li><strong>Luchthaven Lissabon Humberto Delgado (LIS):</strong> 172,7 km &mdash; 1 u 55.</li>
+        <li><strong>Luchthaven Porto Francisco Sá Carneiro (OPO):</strong> 180,7 km &mdash; 2 u 07.</li>
+        <li><strong>Pombal (stadscentrum):</strong> 10,6 km &mdash; 11 min.</li>
+        <li><strong>Pombal (treinstation, Linha do Norte):</strong> 11,3 km &mdash; 12 min.</li>
+      </ul>
+      <p>
+        Ter vergelijking: de A1 is in totaal 301,6 km lang en verbindt Lissabon met Porto. Ons huis ligt ongeveer
+        halverwege, iets onder het midden. Daardoor komt de rit uit beide richtingen neer op ruwweg 165 kilometer
+        snelweg plus een kwartier binnendoor.
+      </p>
+
+      <h2 class="mt-8 mb-3">Route 1: vanaf Lissabon, noordwaarts over de A1</h2>
+      <p>
+        De A1 begint in het noorden van Lissabon, dus vanaf de luchthaven ben je snel buiten de stad: je volgt
+        gewoon de borden <em>A1 / Porto</em>. Daarna is het één lange rechte lijn noordwaarts langs Vila Franca de
+        Xira, Santarém en Torres Novas, met Leiria als laatste grote stad voor je bestemming.
+      </p>
+      <p>
+        Ongeveer 11 kilometer voor de afslag Pombal ligt de <strong>Área de Serviço de Pombal</strong> (kilometer 164),
+        een goede plek om te tanken, koffie te drinken en de kinderen even te laten lopen. Neem daarna de
+        <strong>afslag Pombal</strong> en volg de borden Abiul: de laatste 10,6 kilometer gaan over een rustige
+        binnenlandse weg en duren ongeveer 11 minuten.
+      </p>
+      <p>
+        Reken op iets meer dan de kale rijtijd als je in de ochtendspits Lissabon uit rijdt, of als je onderweg
+        stopt. Met een tussenstop is 2 uur tot 2 uur 15 een realistischer beeld dan 1 u 55.
+      </p>
+
+      <h2 class="mt-8 mb-3">Route 2: vanaf Porto, zuidwaarts over de A1</h2>
+      <p>
+        Porto luchthaven ligt ten noorden van de stad. Je rijdt via de ringwegen rond Porto naar de A1 richting
+        Lissabon en daarna zo'n 165 kilometer zuidwaarts, langs Aveiro, Albergaria-a-Velha en Coimbra. Ook hier
+        geldt: de afslag Pombal is je uitgang, gevolgd door dezelfde 11 minuten binnendoor naar Abiul.
+      </p>
+      <p>
+        In theorie is Porto 8 kilometer verder, in de praktijk kan het verschil omslaan door de drukte rond Porto
+        en door de tijd die je kwijt bent met het verlaten van de luchthaven. Als de vluchten van en naar Porto
+        goedkoper of gunstiger getimed zijn, is er geen enkele reden om per se op Lissabon te vliegen.
+      </p>
+
+      <h2 class="mt-8 mb-3">Tol, huurauto en praktische zaken</h2>
+      <p>
+        De A1 is een tolweg in concessie van Brisa, met tol op het grootste deel van het traject (de stukken vlak bij
+        Lissabon en Porto zijn vrij). Bij de oprit pak je een ticket en bij de afrit reken je af &mdash; met kaart,
+        contant of via de groene <em>Via Verde</em>-poortjes als je auto een transponder heeft. Vraag bij het huren
+        van de auto altijd of de transponder actief is; dat scheelt bij de afrit zoeken naar het juiste poortje.
+      </p>
+      <p>
+        Verder is het handig om vooraf te bedenken wat je nodig hebt: een automaat als je geen schakel gewend bent,
+        een kinderzitje (verplicht tot 12 jaar of 135 cm, afhankelijk van de zitplaats) en voldoende bagageruimte.
+        Tanken doe je het beste bij het verlaten van de snelweg; in Abiul zelf rijd je vooral korte stukjes.
+      </p>
+      <p>
+        Een auto is geen luxe maar praktisch noodzakelijk: de dichtstbijzijnde stranden liggen op 35 tot 40 minuten
+        en ook de daguitstappen naar Coimbra, Tomar of de Serra de Sicó doe je met de auto. Meer daarover lees je op
+        de pagina <a href="/nl/daguitstapjes/" class="text-terracotta-500 hover:text-terracotta-600 underline">daguitstapjes</a>
+        en in ons overzicht van <a href="/nl/locatie/" class="text-terracotta-500 hover:text-terracotta-600 underline">de locatie en reistijden</a>.
+      </p>
+
+      <h2 class="mt-8 mb-3">Alternatief: met de trein naar Pombal</h2>
+      <p>
+        Pombal ligt aan de Linha do Norte, de hoofdlijn tussen Lissabon en Porto. Er stoppen regionale treinen en
+        een deel van de Intercidades; de dienstregeling wisselt per seizoen, dus controleer je verbinding op
+        cp.pt voordat je boekt. Vanaf het station in Pombal ben je in <strong>12 minuten en 11,3 kilometer</strong>
+        bij het huis &mdash; met een taxi of met een transfer die je vooraf regelt.
+      </p>
+      <p>
+        Deze optie is vooral interessant als je een paar dagen in Lissabon of Porto blijft en daarna doorreist,
+        of als je liever niet zelf over de snelweg rijdt. Voor een verblijf van een week met uitstapjes in de
+        omgeving is een huurauto toch de flexibelste keuze.
+      </p>
+
+      <h2 class="mt-8 mb-3">De laatste 11 kilometer: Abiul binnenrijden</h2>
+      <p>
+        Na de afslag Pombal verandert het landschap meteen: minder snelweg, meer olijfgaarden, pijnbomen en
+        kiezelmuurtjes. Abiul is een dorp in de gemeente Pombal, met een eigen freguesia van 53,16 km² en ongeveer
+        2.236 inwoners. Het historische centrum is klein en overzichtelijk, met een kerk, pleintjes en de oudste
+        arena van Portugal.
+      </p>
+      <p>
+        Supermarkt, apotheek, cafés en restaurants liggen op loopafstand van het huis. Dat betekent dat je na een
+        lange reisdag niet meer de auto in hoeft: je kunt je auto uitladen, iets eten in het dorp en de eerste avond
+        rustig afsluiten. Voor de eerste maaltijd in de buurt hebben we een aparte gids:
+        <a href="/nl/blog/beste-restaurants-pombal-portugal/" class="text-terracotta-500 hover:text-terracotta-600 underline">de beste restaurants rond Pombal</a>.
+      </p>
+
+      <h2 class="mt-8 mb-3">Aankomsttijd, terugreis en buffer</h2>
+      <p>
+        Laat je verwachte aankomsttijd vooraf weten via de <a href="/nl/contact/" class="text-terracotta-500 hover:text-terracotta-600 underline">contactpagina</a>,
+        zeker als je vlucht 's avonds landt. In december wordt het rond 17 uur donker, en de laatste kilometers
+        door het binnenland zijn dan een stuk minder aangenaam dan bij daglicht. Land je na 16 uur in Lissabon of
+        Porto, houd dan rekening met een aankomst in het donker.
+      </p>
+      <p>
+        Voor de terugreis geldt het omgekeerde: reken 2 uur rijden plus de tijd voor het inleveren van de huurauto
+        en de gebruikelijke 2 uur voor een Europese vlucht. Vertrek je vanuit Abiul rond 06.00 uur, dan haal je een
+        vlucht rond 10.30 uur comfortabel. Wil je zekerheid, plan dan een nacht extra aan het begin of einde van je
+        verblijf in plaats van een krappe aansluiting.
+      </p>
+
+      <h2 class="mt-8 mb-3">Veelgestelde vragen</h2>
+      <p>
+        <strong>Is Lissabon of Porto dichterbij?</strong> Bijna gelijk: 172,7 km vanaf LIS tegen 180,7 km vanaf OPO.
+        Het verschil is 8 kilometer en ongeveer 12 minuten.
+      </p>
+      <p>
+        <strong>Heb ik een auto nodig?</strong> Voor boodschappen in Abiul niet, voor de stranden en daguitstappen wel.
+        De dichtstbijzijnde kust ligt op 35 tot 40 minuten rijden.
+      </p>
+      <p>
+        <strong>Kan ik met het openbaar vervoer komen?</strong> Ja. Pombal heeft een station aan de Linha do Norte,
+        11,3 km van het huis. Check de actuele dienstregeling op cp.pt.
+      </p>
+      <p>
+        <strong>Hoeveel tol betaal ik?</strong> Dat hangt af van je route en het soort voertuig. De A1 is een tolweg
+        met ticket bij de oprit en afrekening bij de afrit; de tarieven vind je op de site van Brisa.
+      </p>
+    </div>
+
+    <div class="mt-10 pt-6 border-t border-stone-200">
+      <p class="text-sm text-muted font-body">
+        Wil je weten hoe de dagindeling eruitziet als je eenmaal bent aangekomen? Lees dan
+        <a href="/nl/blog/ontdek-abiul-pombal-centraal-portugal/" class="text-terracotta-500 hover:text-terracotta-600 underline">wat er te doen is in Abiul en Pombal</a>
+        of bekijk de <a href="/nl/boeking/" class="text-terracotta-500 hover:text-terracotta-600 underline">beschikbaarheid en tarieven</a>.
+      </p>
+    </div>
+  </article>
+
+  <CTASection
+    title="Van vlucht naar voordeur, zonder verrassingen"
+    subtitle="Boek je verblijf in Abiul en laat ons weten wanneer je landt — dan staat het huis klaar"
+    primaryCta={{ label: 'Bekijk beschikbaarheid', href: '/nl/boeking/' }}
+    variant="terracotta"
+  />
+</BaseLayout>
