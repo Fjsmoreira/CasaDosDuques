@@ -58,7 +58,8 @@ export type RouteKey =
   | 'blogPlagesAtlantiquePombal'
   | 'blogZwemmenPombal'
   | 'blogObidosVilaNatal'
-  | 'blogVliegveldPombal';
+  | 'blogVliegveldPombal'
+  | 'blogCentraalPortugal3Dagen';
 
 export const LOCALE_CODES: LocaleCode[] = ['en', 'pt', 'nl', 'fr'];
 
@@ -300,6 +301,9 @@ export const ROUTE_GROUPS: Record<RouteKey, Partial<Record<LocaleCode, string>>>
   },
   blogVliegveldPombal: {
     nl: '/nl/blog/vliegveld-lissabon-of-porto-naar-pombal/',
+  },
+  blogCentraalPortugal3Dagen: {
+    nl: '/nl/blog/centraal-portugal-3-dagen-hoogtepunten-vanuit-pombal/',
   },
 };
 

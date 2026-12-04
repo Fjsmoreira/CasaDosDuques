@@ -1,0 +1,108 @@
+---
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import CTASection from '../../../components/CTASection.astro';
+
+const canonicalUrl = 'https://casadosduques.pt/nl/blog/centraal-portugal-3-dagen-hoogtepunten-vanuit-pombal/';
+const schema = {
+  '@context': 'https://schema.org',
+  '@graph': [
+    {
+      '@type': 'Article',
+      headline: 'Centraal Portugal in 3 dagen: 9 hoogtepunten binnen 90 minuten van Pombal',
+      description: 'Drie dagen, negen hoogtepunten, allemaal minder dan 90 minuten rijden van Abiul: de UNESCO-kloosters van Tomar, Batalha en Alcobaça, Nazaré en Óbidos aan de kust, Coimbra en Conímbriga. Met echte rijtijden per etappe.',
+      author: { '@type': 'Person', name: 'Casa dos Duques' },
+      datePublished: '2026-12-04',
+      dateModified: '2026-12-04',
+      image: 'https://casadosduques.pt/images/house-exterior.jpg',
+      publisher: { '@type': 'Organization', name: 'Casa dos Duques' },
+      mainEntityOfPage: { '@type': 'WebPage', '@id': canonicalUrl },
+    },
+    {
+      '@type': 'BreadcrumbList',
+      itemListElement: [
+        { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://casadosduques.pt/nl/' },
+        { '@type': 'ListItem', position: 2, name: 'Blog', item: 'https://casadosduques.pt/nl/blog/' },
+        { '@type': 'ListItem', position: 3, name: 'Centraal Portugal in 3 dagen', item: canonicalUrl },
+      ],
+    },
+  ],
+};
+---
+
+<BaseLayout
+  title="Centraal Portugal in 3 dagen: 9 hoogtepunten binnen 90 minuten van Pombal"
+  description="Drie dagen in Centraal Portugal: de UNESCO-kloosters van Tomar, Batalha en Alcobaça, Nazaré en Óbidos, Coimbra en Conímbriga — met rijtijden per etappe vanaf Abiul, Pombal."
+  canonical="/nl/blog/centraal-portugal-3-dagen-hoogtepunten-vanuit-pombal/"
+  locale="nl"
+  schema={schema}
+>
+  <article class="max-w-3xl mx-auto px-4 py-12">
+    <div class="mb-8">
+      <div class="flex items-center gap-2 text-sm text-muted font-body mb-4">
+        <span class="bg-stone-100 text-wood-700 px-3 py-1">Reisroute</span>
+        <span>December 2026</span>
+        <span>&middot; 8 min lezen</span>
+      </div>
+      <h1 class="leading-tight mb-4">Centraal Portugal in 3 dagen: 9 hoogtepunten binnen 90 minuten van Pombal</h1>
+      <p class="text-lg text-muted font-body">Drie dagen zijn genoeg voor de kern van Centraal Portugal: drie UNESCO-kloosters, twee Atlantische kuststeden en een Romeinse stad. Alle negen liggen op minder dan 90 minuten rijden van <a href="/nl/" class="text-terracotta-500 hover:text-terracotta-600 underline">Casa dos Duques</a> in Abiul. De dichtstbijzijnde is Con&iacute;mbriga (38 km, 40 minuten), de verste is &Oacute;bidos (97 km, 80 minuten) &mdash; alle afstanden hieronder zijn OSRM-berekeningen vanaf de woning op 4 december 2026. Reken per dag op twee tot drie uur achter het stuur; de rest van de dag loop je.</p>
+    </div>
+
+    <div class="text-muted leading-relaxed space-y-4 font-body">
+      <h2 class="mt-8 mb-3">Waarom drie dagen, en waarom vanuit Pombal</h2>
+      <p>Reisgidsen zetten Centraal Portugal meestal neer als &ldquo;wat je onderweg van Lissabon naar Porto meeneemt&rdquo;. Dat is jammer, want de regio heeft een compacte cluster erfgoed die je nergens anders in Portugal in deze dichtheid vindt. Vanuit Abiul rijd je in <strong>12 minuten en 11 km</strong> naar Pombal, waar de A1 en het treinstation liggen; vanaf dat punt waaiert alles uit. De indeling hieronder is geografisch, niet chronologisch: je rijdt geen kilometers heen en weer. Wil je liever per dag kiezen, begin dan bij de <a href="/nl/daguitstapjes/" class="text-terracotta-500 hover:text-terracotta-600 underline">daguitstapjes vanuit Pombal</a>.</p>
+
+      <h2 class="mt-8 mb-3">Dag 1 &mdash; de drie kloosters die UNESCO zelf beschermt</h2>
+      <p>De sterkste dag van de drie, en de enige die je niet moet opsplitsen: drie kloosters in een driehoek van nog geen 65 km, alle drie Werelderfgoed, elk om een andere reden.</p>
+      <p><strong>Tomar, Convento de Cristo</strong> &mdash; 40,1 km, 48 minuten. De burcht van de Tempeliers groeide vanaf de 12e eeuw uit tot het hoofdkwartier van de Orde van Christus. De ronde <em>Charola</em> in het hart is een van de vreemdste kerkruimtes van Europa: een achthoekig tempelierscentrum waar later een manuelijnse kerk omheen werd gebouwd. Werelderfgoed sinds <strong>1983</strong>. Reken twee uur.</p>
+      <p><strong>Batalha, Mosteiro de Santa Maria da Vit&oacute;ria</strong> &mdash; 44,1 km en 42 minuten vanaf Tomar. Gebouwd na de Slag bij Aljubarrota (1385), met de stichterskapel en het graf van Hendrik de Zeevaarder, en de <em>Capelas Imperfeitas</em> waarvan de open lucht boven het metselwerk nooit werd dichtgemaakt. Ook <strong>1983</strong>, ook ongeveer twee uur.</p>
+      <p><strong>Alcoba&ccedil;a, Mosteiro de Santa Maria</strong> &mdash; 20,5 km en 25 minuten vanaf Batalha. De grootste gotische kerk van Portugal, en het detail dat mensen onthouden: de graftombes van D. Pedro I en D. In&ecirc;s de Castro liggen er voet tegen voet, zodat ze bij de wederopstanding als eersten elkaar zouden zien. Werelderfgoed sinds <strong>1989</strong>. Een uur is genoeg.</p>
+      <p>Van Alcoba&ccedil;a terug naar Abiul is het <strong>68,8 km en 69 minuten</strong>. Vertrek om 09:00 en je bent rond 18:00 thuis, met overal ruim de tijd en een lunchstop in Tomar of Batalha.</p>
+
+      <h2 class="mt-8 mb-3">Dag 2 &mdash; de Atlantische kust: Nazar&eacute; en &Oacute;bidos</h2>
+      <p><strong>Nazar&eacute;</strong> &mdash; 71,7 km, 68 minuten. Het dorp heeft twee delen: de visserswijk aan zee en de <em>S&iacute;tio</em> hoog op de klif, bereikbaar met kabelbaan of auto. Vanaf de punt bij het heiligdom kijk je over de hele baai, en van oktober tot maart is de <em>Praia do Norte</em> het toneel van de grootste golven die surfers ter wereld aankunnen. Met kinderen is dit niet de beste zwemplek &mdash; de deining is hier serieus; onze <a href="/nl/blog/zwemmen-bij-pombal-zee-of-rivier-stranden-gezinnen/" class="text-terracotta-500 hover:text-terracotta-600 underline">zes zwemplekken bij Pombal</a> zijn dan een beter plan.</p>
+      <p><strong>&Oacute;bidos</strong> &mdash; 40,2 km en 32 minuten vanaf Nazar&eacute;. Een volledig ommuurde middeleeuwse stad waar je over de wallen loopt en de <em>ginjinha</em> in een chocoladebekertje krijgt. In december komt daar het <em>&Oacute;bidos Vila Natal</em> bij: van <strong>27 november 2026 tot 3 januari 2027</strong>, dit jaar met Pinocchio als thema, algemeen ticket <strong>12 euro</strong> en kinderen <strong>8 euro</strong>, gesloten op <strong>25 december en 1 januari</strong>. In die periode is &Oacute;bidos geen laatste stopje maar een bestemming met een vaste aankomsttijd.</p>
+      <p>Terug naar Abiul: <strong>97,8 km en 80 minuten</strong> &mdash; de langste rit van de drie dagen.</p>
+
+      <h2 class="mt-8 mb-3">Dag 3 &mdash; Coimbra en de Romeinen op de terugweg</h2>
+      <p><strong>Coimbra</strong> &mdash; 60,9 km, 49 minuten. De universiteitsheuvel Alta en de wijk Sofia staan sinds <strong>2013</strong> op de Werelderfgoedlijst; het pronkstuk is de <em>Biblioteca Joanina</em>, gebouwd tussen 1717 en 1728, met drie zalen in groen, rood en zwart verguld hout en ongeveer 70.000 banden. De bibliotheek werkt met tijdsloten die je vooraf via uc.pt boekt &mdash; in het hoogseizoen en in weekends geen formaliteit, daarbuiten meestal dezelfde dag nog te krijgen. De volledige planning staat in <a href="/nl/blog/coimbra-dagtocht-vanuit-pombal/" class="text-terracotta-500 hover:text-terracotta-600 underline">Coimbra in &eacute;&eacute;n dag vanuit Pombal</a>.</p>
+      <p><strong>Con&iacute;mbriga</strong> &mdash; 17,4 km en 21 minuten vanaf Coimbra, daarna 38,3 km en 40 minuten naar Abiul. De best bewaarde Romeinse nederzetting van Portugal: een complete stad met badhuis en winkels, en de <em>Casa dos Repuxos</em> met grotendeels intacte moza&iuml;ekvloeren. De stad werd in de 5e eeuw verlaten. Reken anderhalf uur, inclusief het museum.</p>
+
+      <h2 class="mt-8 mb-3">De drie dagen op &eacute;&eacute;n rij</h2>
+      <ul class="list-disc pl-6 space-y-2">
+        <li><strong>Dag 1</strong> &mdash; Abiul &rarr; Tomar (40 km, 48 min) &rarr; Batalha (44 km, 42 min) &rarr; Alcoba&ccedil;a (21 km, 25 min) &rarr; Abiul (69 km, 69 min): ongeveer 174 km.</li>
+        <li><strong>Dag 2</strong> &mdash; Abiul &rarr; Nazar&eacute; (72 km, 68 min) &rarr; &Oacute;bidos (40 km, 32 min) &rarr; Abiul (98 km, 80 min): ongeveer 210 km.</li>
+        <li><strong>Dag 3</strong> &mdash; Abiul &rarr; Coimbra (61 km, 49 min) &rarr; Con&iacute;mbriga (17 km, 21 min) &rarr; Abiul (38 km, 40 min): ongeveer 116 km.</li>
+      </ul>
+
+      <h2 class="mt-8 mb-3">Als je maar &eacute;&eacute;n dag hebt</h2>
+      <p>Kies dan dag 1: de drie kloosters zijn het enige dat je nergens anders in deze concentratie krijgt, en de rit ernaartoe is kort. Reis je met kinderen, dan is Coimbra plus Con&iacute;mbriga vaak prettiger dan de kust, waar de golven het zwemmen beperken. En bij regen is Coimbra de beste optie &mdash; de bibliotheek, het wetenschapsmuseum en de caf&eacute;s van de Baixa liggen allemaal binnen. In december is dat geen theoretisch scenario.</p>
+
+      <h2 class="mt-8 mb-3">De drie die we vaak overslaan</h2>
+      <ul class="list-disc pl-6 space-y-2">
+        <li><strong>F&aacute;tima</strong> &mdash; 60,1 km en 52 minuten. Het heiligdom is gratis; de grote bedevaarten zijn op 13 mei en 13 oktober, als het er echt vol is. Buiten die dagen een van de rustigste grote sites van het land.</li>
+        <li><strong>Kasteel van Leiria</strong> &mdash; 36,1 km en 41 minuten. Boven de stad, met een binnenplaats die in de 14e eeuw een koninklijk paleis werd, en uitzicht over de Lis.</li>
+        <li><strong>Mata do Bu&ccedil;aco</strong> &mdash; 84 km en 70 minuten. Een ommuurd bos met exotische bomen, een klooster en een paleis dat eind 19e eeuw als koninklijk jachtslot werd gebouwd.</li>
+      </ul>
+
+      <h2 class="mt-8 mb-3">Praktisch: tol, licht en timing</h2>
+      <p><strong>Tol.</strong> De A1 is een tolweg met tickets of elektronische registratie; huurauto&rsquo;s hebben meestal een <em>Via Verde</em>-kastje. De routes naar Tomar en Batalha lopen deels over de IC2 en N-wegen, waar je niets betaalt maar langzamer rijdt &mdash; de rijtijden hierboven zijn de snelste route, niet de goedkoopste.</p>
+      <p><strong>Licht.</strong> Half december komt de zon boven Abiul op om <strong>07:48</strong> en gaat ze onder om <strong>17:10</strong> (Open-Meteo, 15 december). Dus vroeg vertrekken en de laatste stop voor 15:30 plannen. In juni heb je vier uur extra daglicht en kun je dezelfde route met een strandmiddag combineren.</p>
+      <p><strong>Drukte.</strong> December en januari zijn de rustigste maanden op deze route: geen rijen bij de kloosters en parkeren lukt bijna overal. In juli en augustus boek je de bibliotheek en de populaire kloosters vooraf en vertrek je om 08:00. Voor de avond na terugkomst is onze lijst met <a href="/nl/blog/beste-restaurants-pombal-portugal/" class="text-terracotta-500 hover:text-terracotta-600 underline">restaurants in Pombal</a> handig.</p>
+
+      <h2 class="mt-8 mb-3">Waarom je elke avond terugrijdt naar Abiul</h2>
+      <p>Je kunt deze drie dagen ook doen vanuit Coimbra of Leiria. Het verschil zit in de avond: na een dag kloosters en kust kom je terug in een dorp waar het stil is, waar je buiten zit en waar de kinderen nog in het zwembad kunnen voordat het donker wordt. Daarom zijn de dagtochten vanuit het binnenland ook korter dan vanuit de kustplaatsen zelf. Meer idee&euml;n per seizoen staan bij de <a href="/nl/activiteiten/" class="text-terracotta-500 hover:text-terracotta-600 underline">activiteiten in de regio</a>, en de kustdag staat volledig in ons artikel over <a href="/nl/blog/nazare-golven-dagtocht-vanuit-pombal/" class="text-terracotta-500 hover:text-terracotta-600 underline">Nazar&eacute; en de reuzen golven</a>.</p>
+    </div>
+
+    <div class="mt-8 p-6 bg-stone-100">
+      <p class="text-sm text-muted italic font-body">Bronnen: UNESCO World Heritage Centre &mdash; Convento de Cristo, Tomar (1983), Mosteiro da Batalha (1983), Mosteiro de Alcoba&ccedil;a (1989), University of Coimbra &mdash; Alta and Sofia (2013); organisatie &Oacute;bidos Vila Natal 2026 (27 november 2026 &ndash; 3 januari 2027, algemeen ticket 12 euro, kinderticket 8 euro, gesloten 25 december en 1 januari); Open-Meteo &mdash; zonsopkomst en zonsondergang Abiul, 15 december 2026 (07:48 / 17:10). Afstanden en rijtijden berekend met OSRM vanuit Abiul op 4 december 2026; openingstijden en ticketprijzen kunnen wijzigen &mdash; controleer ze voor vertrek.</p>
+    </div>
+  </article>
+
+  <CTASection
+    title="Drie dagen, negen hoogtepunten, &eacute;&eacute;n uitvalsbasis"
+    subtitle="Casa dos Duques in Abiul &mdash; 12 minuten van de A1, op minder dan 90 minuten van de helft van Centraal Portugal"
+    primaryCta={{ label: 'Boek uw verblijf', href: '/nl/boeking/' }}
+    secondaryCta={{ label: 'Bekijk het huis', href: '/nl/huis/' }}
+    variant="terracotta"
+  />
+</BaseLayout>
