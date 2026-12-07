@@ -1,0 +1,197 @@
+---
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import CTASection from '../../../components/CTASection.astro';
+import OptimizedImage from '../../../components/OptimizedImage.astro';
+
+const canonicalUrl = 'https://casadosduques.pt/fr/blog/coimbra-une-journee-depuis-pombal/';
+const schema = {
+  '@context': 'https://schema.org',
+  '@graph': [
+    {
+      '@type': 'Article',
+      headline: 'Coimbra depuis Pombal : une journée sur la colline UNESCO (60,7 km, 48 min)',
+      description:
+        'Coimbra est à 60,7 km et 48 minutes de la Casa dos Duques, à Abiul. La journée heure par heure : Paço das Escolas, bibliothèque Joanina, Sé Velha, jardin botanique — et la météo réelle de décembre.',
+      author: { '@type': 'Person', name: 'Casa dos Duques' },
+      datePublished: '2026-12-07',
+      dateModified: '2026-12-07',
+      image: 'https://casadosduques.pt/images/hero.jpg',
+      publisher: { '@type': 'Organization', name: 'Casa dos Duques' },
+      mainEntityOfPage: { '@type': 'WebPage', '@id': canonicalUrl },
+    },
+    {
+      '@type': 'BreadcrumbList',
+      itemListElement: [
+        { '@type': 'ListItem', position: 1, name: 'Accueil', item: 'https://casadosduques.pt/fr/' },
+        { '@type': 'ListItem', position: 2, name: 'Blog', item: 'https://casadosduques.pt/fr/blog/' },
+        { '@type': 'ListItem', position: 3, name: 'Coimbra en une journée depuis Pombal', item: canonicalUrl },
+      ],
+    },
+  ],
+};
+---
+
+<BaseLayout
+  title="Coimbra depuis Pombal : une journée sur la colline UNESCO (60,7 km, 48 min)"
+  description="Coimbra à 60,7 km et 48 minutes d'Abiul : la journée heure par heure — Paço das Escolas, bibliothèque Joanina, Sé Velha, jardin botanique, stationnement et météo de décembre."
+  canonical="/fr/blog/coimbra-une-journee-depuis-pombal/"
+  locale="fr"
+  schema={schema}
+>
+  <article class="max-w-3xl mx-auto px-4 py-12">
+    <div class="mb-8">
+      <div class="flex items-center gap-2 text-sm text-muted font-body mb-4">
+        <span class="bg-stone-100 text-wood-700 px-3 py-1">Excursions</span>
+        <span>Décembre 2026</span>
+        <span>&middot; 9 min de lecture</span>
+      </div>
+      <h1 class="leading-tight mb-4">Coimbra depuis Pombal&nbsp;: une journée sur la colline UNESCO (60,7&nbsp;km, 48&nbsp;min)</h1>
+      <p class="text-lg text-muted font-body">
+        Coimbra se trouve à <strong>60,7&nbsp;km et 48&nbsp;minutes de route d&rsquo;Abiul</strong> &mdash; le trajet le
+        plus rapide calculé par OSRM le 7&nbsp;décembre&nbsp;2026&nbsp;: 13&nbsp;km d&rsquo;IC&nbsp;8, puis 35&nbsp;km
+        d&rsquo;A1 et 4&nbsp;km de voirie urbaine. Assez près pour y passer la journée et rentrer dîner au bord de la
+        piscine. La haute ville et le quartier de Sofia sont inscrits au patrimoine mondial de l&rsquo;UNESCO depuis
+        <strong>2013</strong>, et décembre est l&rsquo;un des meilleurs mois pour les visiter&nbsp;:
+        <strong>15,5&nbsp;&deg;C de maximum moyen et une dizaine de jours de pluie</strong> sur le mois (moyennes
+        2021&ndash;2025, Open-Meteo), avec des rues libres de la foule de juillet. Comptez quatre à cinq heures sur
+        place&nbsp;; départ à 9h00, retour vers 18h30.
+      </p>
+    </div>
+
+    <OptimizedImage src="/images/hero.jpg" alt="Casa dos Duques à Abiul, point de départ de la journée à Coimbra" class="w-full my-6" loading="lazy" width={1200} height={800} sizes="(max-width: 896px) 100vw, 896px" />
+
+    <div class="text-muted leading-relaxed space-y-4 font-body">
+      <h2 class="mt-8 mb-3">La route&nbsp;: 48&nbsp;minutes, dont 35&nbsp;km d&rsquo;autoroute payante</h2>
+      <p>
+        Depuis Abiul, on rejoint l&rsquo;<strong>IC&nbsp;8</strong> par la EM&nbsp;501&nbsp;: 13&nbsp;kilom&egrave;tres
+        de voie rapide gratuite jusqu&rsquo;à la hauteur de Pombal, puis <strong>35&nbsp;kilom&egrave;tres d&rsquo;A1</strong>
+        vers le nord. C&rsquo;est le seul tronçon à péage de la journée (badge Via Verde ou ticket, comme sur toutes
+        les autoroutes portugaises) et c&rsquo;est aussi le plus rapide&nbsp;; les nationales parallèles ajoutent
+        facilement un quart d&rsquo;heure. La sortie de Coimbra vous dépose à 4&nbsp;km du centre&nbsp;: inutile de
+        chercher à monter en voiture dans la vieille ville, les rues sont étroites, pentues et largement piétonnes.
+        Le plus simple est de se garer dans un parking payant du centre, puis de tout faire à pied &mdash; comptez
+        2 à 3&nbsp;km de marche cumulée sur la journée, avec des pavés et des escaliers.
+      </p>
+      <p>
+        La circulation est fluide en dehors des heures de bureau, et le stationnement du centre se remplit vite le
+        samedi. Si vous partez à 9h00 d&rsquo;Abiul, vous êtes dans la haute ville avant 10h00, quand les groupes
+        arrivent en car une heure plus tard. Plus de détails sur l&rsquo;accès à la propriété sur la page
+        <a href="/fr/emplacement/" class="text-terracotta-500 hover:text-terracotta-600 underline">emplacement</a>.
+      </p>
+
+      <h2 class="mt-8 mb-3">Le matin&nbsp;: le Pa&ccedil;o das Escolas et la biblioth&egrave;que Joanina</h2>
+      <p>
+        L&rsquo;université de Coimbra a été fondée le <strong>1<sup>er</sup>&nbsp;mars&nbsp;1290</strong> par le roi
+        D.&nbsp;Dinis, par un document signé à Leiria, puis définitivement installée à Coimbra en
+        <strong>1537</strong>. Ses facultés occupent alors l&rsquo;ancien palais royal de l&rsquo;Alc&aacute;&ccedil;ova,
+        acheté par l&rsquo;université en <strong>1597</strong> et rebaptisé <em>Pa&ccedil;o das Escolas</em>. C&rsquo;est
+        ce quadrilatère que l&rsquo;on traverse aujourd&rsquo;hui, entre la Porta Férrea, la Sala dos Capelos et la
+        chapelle São Miguel.
+      </p>
+      <p>
+        Le clou de la visite reste la <strong>biblioth&egrave;que Joanina</strong>, construite de
+        <strong>1717 à 1728</strong> pour abriter la bibliothèque universitaire (on l&rsquo;appelait alors
+        <em>Casa da Livraria</em>). Trois salles baroques, des rayonnages dorés sur plusieurs niveaux, des stucs et
+        des fresques du début du XVIII<sup>e</sup>&nbsp;siècle&nbsp;: on comprend pourquoi la presse britannique l&rsquo;a
+        décrite en 2013 comme la plus spectaculaire du monde. L&rsquo;entrée se fait par
+        <strong>créneaux horaires</strong> et le nombre de visiteurs est limité&nbsp;: prenez le vôtre en arrivant,
+        ou réservez en ligne la veille. Les horaires et tarifs changent en cours d&rsquo;année &mdash; vérifiez ceux
+        du jour sur le site de l&rsquo;université avant de partir.
+      </p>
+      <p>
+        Juste à côté, la <strong>tour de l&rsquo;université</strong> (1728&ndash;1733) se monte par un escalier
+        raide&nbsp;; le panorama sur le Mondego et les toits de la ville vaut l&rsquo;effort, mais la montée
+        n&rsquo;est pas conseillée aux jambes fatiguées ni aux poussettes.
+      </p>
+
+      <h2 class="mt-8 mb-3">La S&eacute; Velha&nbsp;: un chantier ouvert en 1162</h2>
+      <p>
+        À cinq minutes à pied du Pa&ccedil;o, la vieille cathédrale est l&rsquo;autre grand rendez-vous de la
+        matinée. Le chantier démarre véritablement en <strong>1162</strong>, financé par l&rsquo;évêque
+        D.&nbsp;Miguel Salomão, et se prolonge jusqu&rsquo;au début du XIII<sup>e</sup>&nbsp;siècle&nbsp;; le cloître
+        est entrepris vers <strong>1218</strong>. L&rsquo;église est romane, massive, presque fortifiée, avec une
+        rosace et un portail Renaissance ajouté plus tard. Détail qui parle aux visiteurs français&nbsp;: le projet
+        est attribué à un certain <strong>maître Roberto</strong>, d&rsquo;origine française probable, qui dirigeait
+        en même temps le chantier de la cathédrale de Lisbonne. C&rsquo;est l&rsquo;une des rares cathédrales
+        portugaises où l&rsquo;on peut encore lire le XII<sup>e</sup>&nbsp;siècle presque d&rsquo;un seul tenant.
+      </p>
+
+      <h2 class="mt-8 mb-3">L&rsquo;apr&egrave;s-midi&nbsp;: jardin botanique, Mondego et Portugal dos Pequenitos</h2>
+      <p>
+        Après le déjeuner, descendez vers le <strong>jardin botanique</strong>, inauguré en <strong>1772</strong> dans
+        le sillage de la réforme pombaline de l&rsquo;université. Ses <strong>13,5&nbsp;hectares</strong> en terrasses
+        abritent des collections d&rsquo;arbres tropicaux et méditerranéens, des serres et des allées ombragées&nbsp;:
+        c&rsquo;est la pause verte de la journée, et l&rsquo;endroit idéal quand le soleil de midi tape sur les
+        pavés.
+      </p>
+      <p>
+        Avec des enfants, ajoutez le <strong>Portugal dos Pequenitos</strong>, inauguré le
+        <strong>8&nbsp;juin&nbsp;1940</strong>&nbsp;: un parc de miniatures conçu par l&rsquo;architecte Cassiano
+        Branco à l&rsquo;initiative du professeur Bissaya Barreto, où les monuments du pays sont reproduits à
+        hauteur d&rsquo;enfant. Comptez une heure à une heure et demie, et gardez la fin d&rsquo;après-midi pour
+        les rives du <strong>Mondego</strong>&nbsp;: le parc riverain et la passerelle piétonne offrent la vue la
+        plus photographiée de la ville, avec la colline universitaire en arrière-plan.
+      </p>
+
+      <h2 class="mt-8 mb-3">Le retour par Con&iacute;mbriga&nbsp;? Plutôt un autre jour</h2>
+      <p>
+        Les ruines romaines de Con&iacute;mbriga se trouvent à une quinzaine de kilomètres au sud de Coimbra, et à
+        <strong>44,4&nbsp;km / 39&nbsp;minutes d&rsquo;Abiul</strong>. C&rsquo;est une visite à part entière &mdash;
+        mosaïques, thermes, maison aux fontaines &mdash; qui mérite deux heures et une matinée à elle seule. Si vous
+        voulez la caser le même jour, faites-la <em>avant</em> Coimbra&nbsp;: les ruines ouvrent tôt, la colline
+        universitaire se visite mieux après 11h00, et vous rentrez par l&rsquo;A1 sans détour. Toutes les autres
+        idées de sortie sont dans notre guide des
+        <a href="/fr/excursions/" class="text-terracotta-500 hover:text-terracotta-600 underline">excursions au départ de Pombal</a>.
+      </p>
+
+      <h2 class="mt-8 mb-3">Quand venir&nbsp;: décembre, ou le contraire</h2>
+      <p>
+        Les chiffres sont sans ambiguïté. À Coimbra, la moyenne des maxima calculée sur 2021&ndash;2025 est de
+        <strong>15,5&nbsp;&deg;C en décembre</strong>, 15,1&nbsp;&deg;C en janvier et 16,7&nbsp;&deg;C en février, avec
+        environ <strong>88&nbsp;mm de pluie sur le mois de décembre</strong> répartis sur une dizaine de jours. En
+        juillet et août, la moyenne des maxima monte à <strong>29,9 et 30&nbsp;&deg;C</strong>&nbsp;: la ville est
+        belle, mais les files devant la Joanina et les terrasses pleines changent complètement l&rsquo;expérience.
+        Si vous cherchez la lumière et les terrasses, visez avril-mai ou septembre-octobre. Si vous cherchez la
+        ville pour vous, décembre à février est le bon créneau &mdash; prévoyez simplement un coupe-vent et des
+        chaussures qui supportent les pavés mouillés.
+      </p>
+
+      <h2 class="mt-8 mb-3">Pourquoi dormir à Abiul plutôt qu&rsquo;à Coimbra</h2>
+      <p>
+        Coimbra est une ville étudiante&nbsp;: l&rsquo;offre hôtelière du centre est correcte mais chère en semaine
+        universitaire, et les logements du centre historique sont rarement adaptés à une famille avec voiture.
+        Depuis la <a href="/fr/" class="text-terracotta-500 hover:text-terracotta-600 underline">Casa dos Duques</a>,
+        vous êtes à 48&nbsp;minutes de la colline, à une heure des plages atlantiques et à quarante minutes de Tomar&nbsp;:
+        Coimbra devient une journée parmi d&rsquo;autres, et le soir vous retrouvez le jardin, la piscine et le
+        silence de la campagne. Pour choisir le reste du séjour, lisez
+        <a href="/fr/blog/que-visiter-autour-de-pombal/" class="text-terracotta-500 hover:text-terracotta-600 underline">que visiter autour de Pombal</a>.
+      </p>
+
+      <p>
+        Une journée à Coimbra depuis Abiul, c&rsquo;est 121&nbsp;kilomètres aller-retour, quatre à cinq heures de
+        visite et un retour au calme le soir même.
+        <a href="/fr/reservation/" class="text-terracotta-500 hover:text-terracotta-600 underline">Réservez votre séjour à la Casa dos Duques</a>
+        et gardez une journée pour la colline.
+      </p>
+    </div>
+
+    <div class="mt-8 p-6 bg-stone-100">
+      <p class="text-sm text-muted italic font-body">
+        Sources&nbsp;: calculs d&rsquo;itinéraire OSRM / OpenStreetMap du 7&nbsp;décembre&nbsp;2026 depuis Abiul
+        (Coimbra-université 60,7&nbsp;km&nbsp;/&nbsp;48&nbsp;min&nbsp;; Con&iacute;mbriga 44,4&nbsp;km&nbsp;/&nbsp;39&nbsp;min)&nbsp;;
+        Wikipédia (articles Universidade de Coimbra, Biblioteca Joanina, Sé Velha de Coimbra, Jardim Botânico da
+        Universidade de Coimbra, Portugal dos Pequenitos) consultés le 7&nbsp;décembre&nbsp;2026 pour les dates et
+        les superficies&nbsp;; Open-Meteo, archive 2021&ndash;2025, pour les moyennes de température et de
+        précipitations à Coimbra. Horaires, tarifs et fermetures de l&rsquo;université changent&nbsp;: vérifiez
+        toujours sur uc.pt avant de partir.
+      </p>
+    </div>
+  </article>
+
+  <CTASection
+    title="Coimbra à 48 minutes, la campagne à la maison"
+    subtitle="La colline UNESCO le matin, la piscine et le jardin de la Casa dos Duques le soir"
+    primaryCta={{ label: 'Réserver', href: '/fr/reservation/' }}
+    variant="terracotta"
+  />
+</BaseLayout>
