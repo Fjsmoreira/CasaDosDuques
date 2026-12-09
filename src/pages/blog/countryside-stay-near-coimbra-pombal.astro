@@ -1,0 +1,203 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import CTASection from '../../components/CTASection.astro';
+import OptimizedImage from '../../components/OptimizedImage.astro';
+
+const canonicalUrl = 'https://casadosduques.pt/blog/countryside-stay-near-coimbra-pombal/';
+const schema = {
+  '@context': 'https://schema.org',
+  '@graph': [
+    {
+      '@type': 'Article',
+      headline: 'Where to stay near Coimbra: a countryside base 49 minutes out (60.9 km)',
+      description:
+        'Coimbra is 60.9 km and 49 minutes from Casa dos Duques in Abiul, Pombal — 13.4 km of free IC 8 and 35.3 km of A1. The honest case for sleeping outside the UNESCO city, with a one-day plan and December weather.',
+      author: { '@type': 'Person', name: 'Casa dos Duques' },
+      datePublished: '2026-12-09',
+      dateModified: '2026-12-09',
+      image: 'https://casadosduques.pt/images/hero.jpg',
+      publisher: { '@type': 'Organization', name: 'Casa dos Duques' },
+      mainEntityOfPage: { '@type': 'WebPage', '@id': canonicalUrl },
+    },
+    {
+      '@type': 'BreadcrumbList',
+      itemListElement: [
+        { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://casadosduques.pt/' },
+        { '@type': 'ListItem', position: 2, name: 'Blog', item: 'https://casadosduques.pt/blog/' },
+        { '@type': 'ListItem', position: 3, name: 'Where to stay near Coimbra', item: canonicalUrl },
+      ],
+    },
+  ],
+};
+---
+
+<BaseLayout
+  title="Where to stay near Coimbra: a countryside base 49 minutes out (60.9 km)"
+  description="Coimbra is 60.9 km and 49 minutes from Abiul, Pombal: 13.4 km of free IC 8, 35.3 km of A1, 4.1 km into town. Why sleeping outside the UNESCO city works, plus a one-day plan and real December weather."
+  canonical="/blog/countryside-stay-near-coimbra-pombal/"
+  locale="en"
+  schema={schema}
+>
+  <article class="max-w-3xl mx-auto px-4 py-12">
+    <div class="mb-8">
+      <div class="flex items-center gap-2 text-sm text-muted font-body mb-4">
+        <span class="bg-stone-100 text-wood-700 px-3 py-1">Where to stay</span>
+        <span>December 2026</span>
+        <span>&middot; 7 min read</span>
+      </div>
+      <h1 class="leading-tight mb-4">Where to stay near Coimbra: a countryside base 49 minutes out</h1>
+      <p class="text-lg text-muted font-body">
+        If you want Coimbra&rsquo;s UNESCO hill without sleeping on top of it, the practical answer is to base
+        yourself outside the city. From <strong>Casa dos Duques in Abiul, Pombal</strong>, Coimbra&rsquo;s lower
+        town by the Mondego is <strong>60.9&nbsp;km and 49 minutes</strong> by the quickest driving route &mdash;
+        measured with OSRM on 9&nbsp;December&nbsp;2026: <strong>13.4&nbsp;km of free IC&nbsp;8</strong>,
+        <strong>35.3&nbsp;km of the A1</strong> and 4.1&nbsp;km of the EN&nbsp;341 into the centre. That is close
+        enough to spend a full day on the hill and be back for dinner, and far enough that you park once, in the
+        morning, and never think about the car again.
+      </p>
+    </div>
+
+    <OptimizedImage src="/images/hero.jpg" alt="Casa dos Duques in Abiul, Pombal — a countryside base 49 minutes from Coimbra" class="w-full my-6" loading="lazy" width={1200} height={800} sizes="(max-width: 896px) 100vw, 896px" />
+
+    <div class="text-muted leading-relaxed space-y-4 font-body">
+      <h2 class="mt-8 mb-3">Why sleep outside Coimbra at all?</h2>
+      <p>
+        Coimbra is a working university city of about 140,000 people built across a steep hill above the Mondego,
+        and the part you have come to see &mdash; the <em>Alta</em> around the Pa&ccedil;o das Escolas and the
+        <em>Baixa</em> below it &mdash; is exactly the part where driving stops being a good idea. The streets are
+        narrow, many are pedestrian or one-way, and the ones that are not are cobbled and steep. A hotel inside the
+        old town usually means an underground car park on the edge of it and a walk uphill with your bags.
+      </p>
+      <p>
+        A countryside base inverts that: you drive in on the motorway, leave the car in a garage at the bottom of
+        the hill for the day, walk everything, and drive home on the A1 while the city is still emptying. For a
+        family with a car, a pool and a week of day trips planned, it is usually the better trade &mdash; quieter
+        nights, space outside, and a forty-minute radius that also reaches Con&iacute;mbriga, Bu&ccedil;aco and
+        F&aacute;tima. The one thing you give up is being able to walk to dinner in Coimbra and back. If that is
+        the whole point of your trip, stay in the city.
+      </p>
+
+      <h2 class="mt-8 mb-3">The drive, road by road</h2>
+      <p>
+        From the house you join the <strong>IC&nbsp;8</strong> within a few minutes and stay on it for
+        <strong>13.4&nbsp;km</strong> of free dual carriageway, past Pombal. Then comes the only paid stretch of the
+        day: <strong>35.3&nbsp;km of the A1</strong> north, the main Lisbon&ndash;Porto motorway, which in Portugal
+        is tolled electronically &mdash; either with a <em>Via Verde</em> transponder or with the ticket-and-pay
+        system at the booth. After the Coimbra exit it is <strong>4.1&nbsp;km of the EN&nbsp;341</strong> down to the
+        river and the lower town.
+      </p>
+      <p>
+        In practice: <strong>49 minutes</strong> off-peak, and closer to an hour if you leave between 08:30 and
+        09:30 or come back between 17:30 and 19:00. The old national roads parallel to the A1 are toll-free but add
+        a good quarter of an hour each way, which is rarely worth it for a day trip. Fuel up before you leave
+        Pombal, not on the motorway.
+      </p>
+
+      <h2 class="mt-8 mb-3">Park once, at the bottom of the hill</h2>
+      <p>
+        Do not try to drive up into the Alta. Aim instead for one of the underground garages on the edge of the
+        Baixa, near the Mondego &mdash; you will see the signs before you reach the river &mdash; and start walking
+        from there. The classic day is a loop, not a series of drives: garage, Baixa, up to the Pa&ccedil;o das
+        Escolas, across to the S&eacute; Velha, down through the shopping streets, along the river, back to the car.
+        Expect <strong>2 to 3&nbsp;km of walking</strong> with real cobbles and stairs, so trainers beat anything
+        with a heel.
+      </p>
+
+      <h2 class="mt-8 mb-3">A one-day plan that actually fits</h2>
+      <p>
+        Leave Abiul at <strong>09:00</strong>, park by <strong>10:00</strong>. The university was chartered by King
+        Dinis on <strong>1&nbsp;March&nbsp;1290</strong> and only settled permanently in Coimbra in
+        <strong>1537</strong>; its faculties took over the old royal palace on the Alc&aacute;&ccedil;ova, bought in
+        1597 and renamed the <em>Pa&ccedil;o das Escolas</em>. The whole ensemble &mdash; Alta and Sofia &mdash;
+        has been a <strong>UNESCO World Heritage Site since 2013</strong>.
+      </p>
+      <p>
+        Start at the <strong>Porta Férrea</strong>: the courtyard, the Sala dos Capelos and the chapel of
+        S&atilde;o Miguel take half an hour. Then the <strong>Biblioteca Joanina</strong>, built between
+        <strong>1717 and 1728</strong>, three baroque rooms of gilded shelves and painted ceilings, and the single
+        most photographed interior in Portugal. Entry runs on <strong>timed slots with a limited number of
+        visitors</strong>: take the next available slot when you arrive, or book online the day before in high
+        season. Hours and ticket prices change through the year, so check the university&rsquo;s own page before
+        you travel rather than trusting a blog.
+      </p>
+      <p>
+        Climb the <strong>torre da universidade</strong> if your legs allow &mdash; the view over the Mondego and the
+        rooftops is the reward &mdash; then walk five minutes to the <strong>S&eacute; Velha</strong>, begun in
+        <strong>1162</strong> and one of the purest Romanesque cathedrals in the country, still almost unchanged
+        from the outside. Lunch late, around 13:30, in the Baixa. The afternoon is the
+        <strong>Jardim Bot&acirc;nico</strong> (founded 1772, 13.5 hectares on the slope below the Alta) or
+        <strong>Portugal dos Pequenitos</strong> if you have children, then coffee by the river. Leave at
+        <strong>17:30</strong> and you are home before <strong>18:30</strong>.
+      </p>
+
+      <h2 class="mt-8 mb-3">Coimbra in December: 15.3&nbsp;&deg;C and no queues</h2>
+      <p>
+        Winter is the underrated season here. Averaged over the last five Decembers (2021&ndash;2025) in Coimbra,
+        the daily maximum came out at <strong>15.3&nbsp;&deg;C</strong>, with roughly
+        <strong>125&nbsp;mm of rain spread across the month</strong> &mdash; mild, wet, and nothing like northern
+        Europe in December. Some years are dry and bright (December 2024 recorded barely any rain at all), others
+        are properly wet (2022 had 266&nbsp;mm). Pack a rain jacket, keep the plan flexible, and the payoff is a
+        student city in term time with the monuments half empty.
+      </p>
+      <p>
+        It also changes what you do. Rain pushes you indoors: the library, the science museum in the old
+        <em>Laborat&oacute;rio Chimico</em>, a long lunch. A clear cold day is for the tower, the botanical garden
+        and the river. Either way, the two-hour lunch is the correct response to Portuguese winter.
+      </p>
+
+      <h2 class="mt-8 mb-3">If you have a second day</h2>
+      <p>
+        Coimbra is the anchor, but the same base reaches two more places that most short-stay visitors skip.
+        <strong>Con&iacute;mbriga</strong>, the best-preserved Roman town in Portugal, is
+        <strong>44.4&nbsp;km and 39 minutes</strong> away and takes a morning. The <strong>Mata do
+        Bu&ccedil;aco</strong> &mdash; the walled forest above Luso with the abandoned palace-hotel inside it &mdash;
+        is <strong>85.5&nbsp;km and 66 minutes</strong>, a full day if you pair it with the convent at
+        Bu&ccedil;aco and lunch in Luso. Our
+        <a href="/blog/bussaco-forest-luso-day-trip-pombal/" class="text-terracotta-500 hover:text-terracotta-600 underline">Bu&ccedil;aco
+        day-trip guide</a> has that route in detail.
+      </p>
+
+      <h2 class="mt-8 mb-3">Where to base it</h2>
+      <p>
+        <a href="/" class="text-terracotta-500 hover:text-terracotta-600 underline">Casa dos Duques</a> sits in
+        Abiul, eleven minutes from Pombal and a few minutes from the IC&nbsp;8, which is what makes a Coimbra day
+        this easy in the first place. The
+        <a href="/day-trips/" class="text-terracotta-500 hover:text-terracotta-600 underline">day trips page</a>
+        lists every UNESCO site inside an hour with real drive times, the
+        <a href="/guide/central-portugal/" class="text-terracotta-500 hover:text-terracotta-600 underline">Central
+        Portugal guide</a> explains how the region fits together, and the
+        <a href="/guide/pombal/" class="text-terracotta-500 hover:text-terracotta-600 underline">Pombal guide</a>
+        covers the castle and the old town ten minutes from the gate. If you are driving down from the airport
+        first, the
+        <a href="/blog/central-portugal-road-trip-by-car-ev/" class="text-terracotta-500 hover:text-terracotta-600 underline">road-trip
+        guide</a> covers the Lisbon and Porto approach.
+      </p>
+      <p>
+        One honest caveat: a day trip to Coimbra costs you an hour and a half of driving in total. If the
+        university is the reason for your whole holiday, sleep in the city for two nights and move out here for
+        the rest. If it is one highlight among many, the countryside base wins on nearly every other count.
+      </p>
+    </div>
+
+    <div class="mt-8 p-6 bg-stone-100">
+      <p class="text-sm text-muted italic font-body">
+        Sources: distances and drive times calculated with OSRM from Abiul (39.8726, &minus;8.5386; geocoded with
+        Nominatim) to Coimbra&rsquo;s lower town (40.2077, &minus;8.4278) on 9&nbsp;December&nbsp;2026 &mdash;
+        60.9&nbsp;km, 49&nbsp;min, of which 13.4&nbsp;km IC&nbsp;8, 35.3&nbsp;km A1 and 4.1&nbsp;km EN&nbsp;341;
+        Con&iacute;mbriga 44.4&nbsp;km / 39&nbsp;min; Mata do Bu&ccedil;aco 85.5&nbsp;km / 66&nbsp;min. December
+        temperatures and rainfall from the Open-Meteo historical archive for Coimbra, daily values for December
+        2021&ndash;2025 (mean daily maximum 15.3&nbsp;&deg;C; mean monthly total 125&nbsp;mm). University history and
+        UNESCO inscription (2013) from the University of Coimbra and the UNESCO World Heritage List. Opening hours,
+        ticket prices and library time slots change during the year &mdash; confirm them with the university before
+        travelling.
+      </p>
+    </div>
+  </article>
+
+  <CTASection
+    title="Coimbra in a day, countryside at night"
+    subtitle="Stay in Abiul, Pombal — 49 minutes from the UNESCO hill, with a pool and no parking to fight for"
+    primaryCta={{ label: 'Book your stay', href: '/booking/' }}
+    variant="terracotta"
+  />
+</BaseLayout>

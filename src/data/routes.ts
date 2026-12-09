@@ -60,7 +60,8 @@ export type RouteKey =
   | 'blogObidosVilaNatal'
   | 'blogVliegveldPombal'
   | 'blogCentraalPortugal3Dagen'
-  | 'blogCoimbraJourneeFr';
+  | 'blogCoimbraJourneeFr'
+  | 'blogCountrysideCoimbra';
 
 export const LOCALE_CODES: LocaleCode[] = ['en', 'pt', 'nl', 'fr'];
 
@@ -308,6 +309,9 @@ export const ROUTE_GROUPS: Record<RouteKey, Partial<Record<LocaleCode, string>>>
   },
   blogCoimbraJourneeFr: {
     fr: '/fr/blog/coimbra-une-journee-depuis-pombal/',
+  },
+  blogCountrysideCoimbra: {
+    en: '/blog/countryside-stay-near-coimbra-pombal/',
   },
 };
 
