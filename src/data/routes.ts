@@ -254,6 +254,7 @@ export const ROUTE_GROUPS: Record<RouteKey, Partial<Record<LocaleCode, string>>>
     en: '/blog/obidos-nazare-alcobaca-day-trip-pombal/',
   },
   blogFatimaPombal: {
+    en: '/blog/fatima-day-trip-from-pombal/',
     fr: '/fr/blog/fatima-depuis-pombal-une-journee/',
   },
   blogCoimbraPombal: {

@@ -1,0 +1,211 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import CTASection from '../../components/CTASection.astro';
+
+const canonicalUrl = 'https://casadosduques.pt/blog/fatima-day-trip-from-pombal/';
+const schema = {
+  '@context': 'https://schema.org',
+  '@graph': [
+    {
+      '@type': 'Article',
+      headline: 'Fátima from Pombal: the half-day that actually works (60.2 km, 47 minutes)',
+      description:
+        'Fátima is 60.2 km and 47 minutes from Casa dos Duques in Abiul. Entry is free, the winter timetable runs from 1 November to Easter, and the museum exhibitions are currently closed — what to expect on a half-day visit, and when not to go.',
+      author: { '@type': 'Person', name: 'Casa dos Duques' },
+      datePublished: '2026-12-11',
+      dateModified: '2026-12-11',
+      image: 'https://casadosduques.pt/images/hero.jpg',
+      publisher: { '@type': 'Organization', name: 'Casa dos Duques' },
+      mainEntityOfPage: { '@type': 'WebPage', '@id': canonicalUrl },
+    },
+    {
+      '@type': 'BreadcrumbList',
+      itemListElement: [
+        { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://casadosduques.pt/' },
+        { '@type': 'ListItem', position: 2, name: 'Blog', item: 'https://casadosduques.pt/blog/' },
+        { '@type': 'ListItem', position: 3, name: 'Fátima from Pombal', item: canonicalUrl },
+      ],
+    },
+  ],
+};
+---
+
+<BaseLayout
+  title="Fátima from Pombal: a half-day guide (60.2 km, 47 minutes)"
+  description="Fátima is 60.2 km and 47 minutes from Abiul, Pombal. Free entry, the winter timetable in force from 1 November, the museum exhibitions currently closed, and an honest half-day plan with drive times."
+  canonical="/blog/fatima-day-trip-from-pombal/"
+  locale="en"
+  schema={schema}
+>
+  <article class="max-w-3xl mx-auto px-4 py-12">
+    <div class="mb-8">
+      <div class="flex items-center gap-2 text-sm text-muted font-body mb-4">
+        <span class="bg-stone-100 text-wood-700 px-3 py-1">Day trips</span>
+        <span>December 2026</span>
+        <span>&middot; 8 min read</span>
+      </div>
+      <h1 class="leading-tight mb-4">Fátima from Pombal: the half-day that actually works</h1>
+      <p class="text-lg text-muted font-body">
+        The Sanctuary of Fátima is <strong>60.2 km and 47 minutes</strong> from Casa dos Duques in Abiul &mdash; the
+        IC8 to Pombal, then south on the A1 and off at the Fátima exit (OSRM, 11 December 2026). Entry is
+        <strong>free</strong> and the sanctuary is open every day of the year. Half a day covers the essentials; a
+        full day only makes sense if you add Batalha or Alcobaça on the way back. One warning that matters now: the
+        shrine's permanent museum exhibitions are <strong>closed</strong>, so do not build the trip around them.
+      </p>
+    </div>
+
+    <div class="text-muted leading-relaxed space-y-4 font-body">
+      <h2 class="mt-8 mb-3">The numbers before you leave the house</h2>
+      <ul class="list-disc pl-6 space-y-2">
+        <li><strong>Abiul &rarr; Fátima sanctuary</strong> &mdash; 60.2 km, 47 minutes: IC8 east to Pombal, A1 south, Fátima exit, then 4 km of town road.</li>
+        <li><strong>Abiul &rarr; Pombal town</strong> &mdash; 10.9 km, 12 minutes, if you are starting from the station or the shops.</li>
+        <li><strong>Fátima &rarr; Batalha</strong> &mdash; 22.4 km, 26 minutes. The obvious add-on, not a second trip.</li>
+        <li><strong>Fátima &rarr; Alcobaça</strong> &mdash; 41.7 km, 47 minutes. Worth it only if you leave Abiul before 08:30.</li>
+      </ul>
+      <p>
+        The A1 south of Pombal is tolled &mdash; in a rental car, check the toll device before you join it. The IC8
+        between Abiul and Pombal is free.
+      </p>
+
+      <h2 class="mt-8 mb-3">What you actually visit: the Cova da Iria</h2>
+      <p>
+        Everything happens on one sloping field. Between 13 May and 13 October 1917, three children from the hamlet
+        of Aljustrel &mdash; Lúcia, Francisco and Jacinta &mdash; reported six apparitions here. The sanctuary built
+        around that field is now one of the largest Catholic sites in Europe, and you can walk all of it in an hour
+        without a guide or a ticket.
+      </p>
+      <ul class="list-disc pl-6 space-y-2">
+        <li><strong>Capelinha das Aparições</strong> &mdash; the small chapel on the spot of the apparitions, built in 1919, blown up in 1922 and reopened in January 1923. The rosary is recited here at 12:00.</li>
+        <li><strong>Basilica of Our Lady of the Rosary</strong> &mdash; the long 1920s basilica, with the tombs of Francisco, Jacinta and Sister Lúcia in the transept. The 07:30 mass is celebrated here daily.</li>
+        <li><strong>Basilica of the Most Holy Trinity</strong> &mdash; consecrated in 2007, with 8,633 seats in a 125-metre circle. It looks like a conference hall from outside and is far stranger and better inside than photographs suggest.</li>
+        <li><strong>The colonnade</strong> &mdash; 200 columns closing the prayer field, with the 14 altars of the Stations.</li>
+      </ul>
+      <p>
+        Two details most day visitors miss. On the 12th and 13th of each month, and on 15 August and 8 December, the
+        precious crown is on the statue in the Capelinha rather than in the museum. And the esplanade has almost no
+        shade: in July and August the paving is unbearable by 11:00, which is why locals come at 08:00 or after
+        19:00.
+      </p>
+
+      <h2 class="mt-8 mb-3">The winter timetable, and why it changed on 1 November</h2>
+      <p>
+        The shrine runs two timetables &mdash; summer, from Easter to 31 October, and winter, from 1 November to
+        Easter. The current winter programme was announced on 30 October 2026 and moves things in ways that catch
+        out anyone working from an old guidebook:
+      </p>
+      <ul class="list-disc pl-6 space-y-2">
+        <li>The <strong>11:00 mass</strong> is in the Rosary Basilica on weekdays and in the Holy Trinity Basilica at weekends.</li>
+        <li>The <strong>12:30 mass at the Chapel of the Apparitions</strong> now runs daily, not only on Sundays.</li>
+        <li>The Sunday <strong>16:30 mass</strong> is in the Holy Trinity, and Sunday vespers are at <strong>17:30</strong> in the Rosary Basilica.</li>
+        <li>The <strong>14:00 rosary</strong> (Hour of Reparation) is now Saturdays and Sundays only; the 16:00 rosary only on Sundays.</li>
+      </ul>
+      <p>
+        What does not move: the 07:30 mass and the 12:00 rosary. Christmas, Lent and Holy Week bring further
+        changes, so check the shrine's timetable the day before you drive.
+      </p>
+
+      <h2 class="mt-8 mb-3">A half-day plan that leaves the afternoon free</h2>
+      <ul class="list-disc pl-6 space-y-2">
+        <li><strong>08:45</strong> &mdash; leave Abiul; IC8 to Pombal, then the A1 south.</li>
+        <li><strong>09:35</strong> &mdash; park at the north end and walk in, so the basilicas appear in the right order.</li>
+        <li><strong>09:45</strong> &mdash; Chapel of the Apparitions first, before the coaches arrive around 10:30.</li>
+        <li><strong>10:15</strong> &mdash; Rosary Basilica and the tombs; <strong>10:50</strong> the Holy Trinity basilica.</li>
+        <li><strong>11:00</strong> &mdash; mass in the Rosary Basilica on a weekday; <strong>12:00</strong> rosary at the Capelinha.</li>
+        <li><strong>13:00</strong> &mdash; lunch in Fátima, then Aljustrel; <strong>14:15</strong> on the road, back at Abiul by 15:05.</li>
+      </ul>
+
+      <h2 class="mt-8 mb-3">Aljustrel and the Valinhos: the part worth the extra hour</h2>
+      <p>
+        Two kilometres from the sanctuary, Aljustrel keeps the two houses where the seers were born, about 200
+        metres apart: the house of Francisco and Jacinta, bought by the shrine in 1996 and reconstructed, and
+        Lúcia's family house, given by her in 1981. Both are free, and both close over lunch &mdash; roughly 12:45
+        to 14:00 &mdash; so save them for the afternoon.
+      </p>
+      <p>
+        From the hamlet the shepherds' path runs through olive terraces to the <strong>Valinhos</strong>, where the
+        fourth apparition is placed on 19 August 1917, and to the <strong>Loca do Cabeço</strong>, linked by the
+        children to the angel's first and third visits. It is a shaded dirt track, almost empty on a weekday in
+        winter, and the walk that turns a monument visit into a landscape.
+      </p>
+
+      <h2 class="mt-8 mb-3">The museum is closed &mdash; what that changes</h2>
+      <p>
+        As of 11 December 2026 the shrine's museum page lists both permanent exhibitions &mdash; <em>Fátima: Light
+        and Peace</em> and the Aljustrel House-Museum &mdash; as currently unavailable. The precious crown of Our
+        Lady, which holds the bullet that struck John Paul II in 1981, belongs to that collection, so do not promise
+        it to anyone in the car. Temporary exhibitions are announced separately and may still be running.
+      </p>
+      <p>
+        That removes about an hour from the classic itinerary and makes the half-day the sensible default this
+        winter: sanctuary in the morning, Aljustrel after lunch, home before the light goes.
+      </p>
+
+      <h2 class="mt-8 mb-3">When not to come: the 12th and 13th</h2>
+      <p>
+        The monthly pilgrimage is the biggest variable. On the evening of the 12th there is a candle procession on
+        the esplanade, and on the morning of the 13th the pilgrimage mass draws coaches from all over Portugal and
+        Spain. The next one falls on <strong>12&ndash;13 December 2026</strong>: car parks fill by mid-morning, the
+        roads into Fátima crawl, and the sanctuary is not a place for a quiet walk. The anniversary pilgrimages,
+        13 May to 13 October, are bigger again, and August is the busiest month of the year.
+      </p>
+      <p>
+        December and January are the opposite: cold, often foggy, and with the esplanade almost to yourself on a
+        weekday. If you want the atmosphere without the crush, a weekday in winter with the 12:00 rosary is the
+        compromise.
+      </p>
+
+      <h2 class="mt-8 mb-3">If you are not religious, is it worth the drive?</h2>
+      <p>
+        Yes, with one condition: go for the twentieth century, not for a spiritual experience. The Cova da Iria is
+        a remarkable piece of social history &mdash; a field that became a city of faith in a single generation,
+        with three children's testimony at the centre of it, and a basilica of 8,633 seats built for crowds that
+        arrive a few times a year. It is free, it is 47 minutes away, and it takes half a day. If that leaves you
+        cold, skip it without guilt: Batalha and Alcobaça are the same drive and, by any measure, the better
+        architecture.
+      </p>
+
+      <h2 class="mt-8 mb-3">Combining Fátima with the rest of the region</h2>
+      <ul class="list-disc pl-6 space-y-2">
+        <li><strong>Fátima + Batalha</strong> &mdash; 22.4 km and 26 minutes apart. Sanctuary in the morning, the Unfinished Chapels in the afternoon, home by 18:00.</li>
+        <li><strong>Fátima + Alcobaça + Nazaré</strong> &mdash; a long day, the one we describe in our <a href="/blog/obidos-nazare-alcobaca-day-trip-pombal/" class="text-terracotta-500 hover:text-terracotta-600 underline">Silver Coast loop</a>.</li>
+        <li><strong>Fátima + Leiria</strong> &mdash; the castle is 25.8 km and 24 minutes northwest, and a decent wet-weather substitute when the esplanade is under water.</li>
+      </ul>
+      <p>
+        For everything else within an hour of the house &mdash; Coimbra, Tomar, Conímbriga, the river beaches &mdash;
+        start with the <a href="/day-trips/" class="text-terracotta-500 hover:text-terracotta-600 underline">day trips page</a>
+        and the <a href="/guide/central-portugal/" class="text-terracotta-500 hover:text-terracotta-600 underline">Central Portugal guide</a>.
+        Travelling between November and February? The
+        <a href="/blog/winter-central-portugal-december-february/" class="text-terracotta-500 hover:text-terracotta-600 underline">winter guide</a>
+        explains what actually closes.
+      </p>
+
+      <h2 class="mt-8 mb-3">Practical notes</h2>
+      <ul class="list-disc pl-6 space-y-2">
+        <li><strong>Satnav</strong> &mdash; Rua de Santa Isabel 360, 2495-424 Fátima; switchboard +351 249 539 600.</li>
+        <li><strong>Parking</strong> &mdash; the car parks nearest the esplanade are paid; on pilgrimage days arrive before 09:30 or expect a fifteen-minute walk.</li>
+        <li><strong>Footwear</strong> &mdash; the esplanade is flat and accessible; the Aljustrel&ndash;Valinhos path is dirt and uneven after rain.</li>
+        <li><strong>Time and food</strong> &mdash; three hours for the sanctuary alone, five with Aljustrel; fill up in Pombal and eat in Fátima town rather than on the esplanade, where you pay for the view.</li>
+      </ul>
+
+      <p>
+        A day at Fátima from Abiul is 120 km round trip and a return to silence in the evening &mdash; the trade
+        most of our guests make: one day of crowds, the rest of the week in the countryside.
+        <a href="/booking/" class="text-terracotta-500 hover:text-terracotta-600 underline">Check availability at Casa dos Duques</a>
+        and keep one morning free for it.
+      </p>
+    </div>
+
+    <div class="mt-8 p-6 bg-stone-100">
+      <p class="text-sm text-muted italic font-body">
+        Sources: Shrine of Fátima official site (address Rua de Santa Isabel 360, 2495-424 Fátima; phone +351 249 539 600), news item of 30 October 2026 &ldquo;Shrine adopts winter schedule on November 1&rdquo; (weekday 11:00 mass in the Rosary Basilica, weekend 11:00 in the Holy Trinity, daily 12:30 mass at the Chapel of the Apparitions, Sunday 16:30 mass and 17:30 vespers, 14:00 rosary weekends only, 16:00 rosary Sundays only), museum page consulted 11 December 2026 (permanent exhibitions &ldquo;Fátima: Light and Peace&rdquo; and the Aljustrel House-Museum listed as currently unavailable), daily schedule of 11 December 2026 (07:30 mass, 12:00 rosary), calendar entry for the monthly pilgrimage of 13 December 2026. Distances and drive times calculated with OpenStreetMap/OSRM on 11 December 2026 from Abiul (39.8726; -8.5386) to the sanctuary, Batalha, Alcobaça and Leiria. Timetables and museum openings change without long notice: confirm on fatima.pt before you drive.
+      </p>
+    </div>
+  </article>
+
+  <CTASection
+    title="A quiet base 47 minutes from Fátima"
+    subtitle="Pool, garden and the whole of Central Portugal within an hour — in Abiul, Pombal"
+    primaryCta={{ label: 'Book your stay', href: '/booking/' }}
+    variant="terracotta"
+  />
+</BaseLayout>
