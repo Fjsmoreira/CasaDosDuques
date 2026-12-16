@@ -1,0 +1,111 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import CTASection from '../../components/CTASection.astro';
+
+const canonicalUrl = 'https://casadosduques.pt/blog/central-portugal-highlights-from-pombal/';
+const schema = {
+  '@context': 'https://schema.org',
+  '@graph': [
+    {
+      '@type': 'Article',
+      headline: 'Central Portugal highlights: 12 places worth the drive from Pombal',
+      description: 'The highlights of Central Portugal fit inside a 90-minute circle around Pombal: Conímbriga (44.3 km, 39 min), Tomar (40 km, 48 min), Batalha (59.8 km, 49 min), Alcobaça (82.7 km, 63 min), Coimbra (60.7 km, 48 min), Fátima (60.4 km, 47 min), Nazaré (86.1 km, 66 min) and Óbidos (109.1 km, 76 min). With 2026 ticket prices, opening hours and how to combine them.',
+      author: { '@type': 'Person', name: 'Casa dos Duques' },
+      datePublished: '2026-12-16',
+      dateModified: '2026-12-16',
+      image: 'https://casadosduques.pt/images/house-exterior.jpg',
+      publisher: { '@type': 'Organization', name: 'Casa dos Duques' },
+      mainEntityOfPage: { '@type': 'WebPage', '@id': canonicalUrl },
+    },
+    {
+      '@type': 'BreadcrumbList',
+      itemListElement: [
+        { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://casadosduques.pt/' },
+        { '@type': 'ListItem', position: 2, name: 'Blog', item: 'https://casadosduques.pt/blog/' },
+        { '@type': 'ListItem', position: 3, name: 'Central Portugal highlights', item: canonicalUrl },
+      ],
+    },
+  ],
+};
+---
+
+<BaseLayout
+  title="Central Portugal highlights: 12 places worth the drive from Pombal"
+  description="Conímbriga 44.3 km, Tomar 40.0 km, Batalha 59.8 km, Coimbra 60.7 km, Nazaré 86.1 km, Óbidos 109.1 km — the 12 highlights of Central Portugal, ranked by real drive time from Pombal, with 2026 ticket prices and opening hours."
+  canonical="/blog/central-portugal-highlights-from-pombal/"
+  locale="en"
+  schema={schema}
+>
+  <article class="max-w-3xl mx-auto px-4 py-12">
+    <div class="mb-8">
+      <div class="flex items-center gap-2 text-sm text-muted font-body mb-4">
+        <span class="bg-stone-100 text-wood-700 px-3 py-1">Highlights</span>
+        <span>December 2026</span>
+        <span>&middot; 9 min read</span>
+      </div>
+      <h1 class="leading-tight mb-4">Central Portugal highlights: 12 places worth the drive from Pombal</h1>
+      <p class="text-lg text-muted font-body">The highlights of Central Portugal fit inside a 90-minute circle drawn around Pombal. The nearest is the Roman city of <strong>Con&iacute;mbriga</strong> &mdash; <strong>44.3 km, 39 minutes</strong> from Abiul and <strong>&euro;10</strong> per adult. The three UNESCO monasteries are close behind: <strong>Tomar</strong> (<strong>40.0 km, 48 min</strong>, <strong>&euro;15</strong>), <strong>Batalha</strong> (<strong>59.8 km, 49 min</strong>, <strong>&euro;15</strong>) and <strong>Alcoba&ccedil;a</strong> (<strong>82.7 km, 63 min</strong>). <strong>Coimbra</strong> is 60.7 km and 48 minutes; <strong>F&aacute;tima</strong> is 60.4 km and 47 minutes and costs nothing. The farthest on this list, <strong>&Oacute;bidos</strong>, is 109.1 km and 76 minutes. One caveat for a December visit: the sun sets at <strong>17:10</strong> on 16 December, so two sites per day is the realistic maximum.</p>
+    </div>
+
+    <div class="text-muted leading-relaxed space-y-4 font-body">
+      <p>All distances and drive times below were calculated with OpenStreetMap/OSRM routing from Casa dos Duques in Abiul on 16 December 2026 &mdash; the same route a satnav will pick. Prices and hours come from the official sites and the Museus e Monumentos de Portugal ticket platform, checked the same day.</p>
+
+      <h2 class="mt-8 mb-3">The 12 highlights, ranked by drive time</h2>
+      <ul class="list-disc pl-6 space-y-2">
+        <li><strong>Con&iacute;mbriga</strong> &mdash; 44.3 km / 39 min. Portugal&rsquo;s best-preserved Roman city. &euro;10 per adult.</li>
+        <li><strong>Tomar, Convento de Cristo</strong> &mdash; 40.0 km / 48 min. Templar headquarters turned UNESCO monastery. &euro;15.</li>
+        <li><strong>Castelo de Leiria</strong> &mdash; 36.2 km / 41 min. A medieval castle with a 14th-century royal palace inside the walls.</li>
+        <li><strong>Batalha, Mosteiro de Santa Maria da Vit&oacute;ria</strong> &mdash; 59.8 km / 49 min. Built after Aljubarrota, 1385. UNESCO, &euro;15.</li>
+        <li><strong>F&aacute;tima</strong> &mdash; 60.4 km / 47 min. One of Europe&rsquo;s largest Catholic sanctuaries. Free.</li>
+        <li><strong>Coimbra</strong> &mdash; 60.7 km / 48 min. UNESCO university hill, Joanina Library, medieval Baixa.</li>
+        <li><strong>Figueira da Foz</strong> &mdash; 59.6 km / 46 min. A working seaside town with a city beach and a casino.</li>
+        <li><strong>Praia do Osso da Baleia</strong> &mdash; 42.8 km / 38 min. Pombal&rsquo;s own Atlantic beach, Blue Flag in 2026. Free.</li>
+        <li><strong>Alcoba&ccedil;a, Mosteiro de Santa Maria</strong> &mdash; 82.7 km / 63 min. Portugal&rsquo;s largest Gothic church and the tomb of Pedro and In&ecirc;s.</li>
+        <li><strong>Nazar&eacute;</strong> &mdash; 86.1 km / 66 min. Clifftop S&iacute;tio, cable car, and the biggest rideable waves in the world from October to March.</li>
+        <li><strong>Mata do Bu&ccedil;aco</strong> &mdash; 86.0 km / 65 min. A walled arboretum with a palace and a monastery inside.</li>
+        <li><strong>&Oacute;bidos</strong> &mdash; 109.1 km / 76 min. A complete walled medieval town; the walls themselves are free to walk.</li>
+      </ul>
+
+      <h2 class="mt-8 mb-3">The three UNESCO monasteries, and how to pay less</h2>
+      <p><strong>Tomar</strong> is the one that surprises people. The <strong>Convento de Cristo</strong> was the headquarters of the Order of Christ, and its centre is the <em>Charola</em>: a round, eight-sided Templar church with a later Manueline church wrapped around it. It is open daily, 09:00&ndash;17:30, and the ticket is &euro;15 per adult &mdash; &euro;15.92 once the official online booking fee is added. Read the full detail in our <a href="/blog/tomar-convent-of-christ-day-trip-pombal/" class="text-terracotta-500 hover:text-terracotta-600 underline">Tomar day-trip guide</a>.</p>
+      <p><strong>Batalha</strong> opens 09:00&ndash;18:00 between 16 October and 31 March, and to 18:30 from 1 April to 15 October. An adult ticket is &euro;15, seniors over 65 and visitors aged 13&ndash;24 pay &euro;7.50, and a family ticket is discounted by 50%. Allow two hours &mdash; the <em>Capelas Imperfeitas</em>, unfinished because the roof was never closed, take longer than most people plan for.</p>
+      <p><strong>Alcoba&ccedil;a</strong> keeps winter hours from 1 November to 31 March: 09:00&ndash;17:30, last entry at 17:00 (in summer it stays open to 18:30, last entry 18:00). One hour is enough for the church and the tombs. We did not find a current public price listed today, so check the official Museus e Monumentos bilheteira before you go rather than trusting an old guidebook.</p>
+      <p>One genuinely useful detail if you plan to see more than one: the official <strong>Museus e Monumentos de Portugal</strong> ticket platform sells combined tickets. A <strong>Batalha + Tomar</strong> combination starts at <strong>&euro;12.50</strong>, and the <strong>Rota Patrim&oacute;nio Mundial 4</strong> pass, covering four monuments, starts at <strong>&euro;25</strong>. Prices depend on visitor category, so compare against the single tickets (&euro;15 each) before buying.</p>
+
+      <h2 class="mt-8 mb-3">Con&iacute;mbriga: the one that is not a monument at all</h2>
+      <p>Forty minutes south-east of the house, <strong>Con&iacute;mbriga</strong> is a whole Roman town: forum, baths, a shopping street, and the <em>Casa dos Repuxos</em> with its mosaic floors largely intact under shelter. It is open <strong>10:00&ndash;18:00</strong>, with the ticket office closing at <strong>17:15</strong>, and entry is <strong>&euro;10</strong> per adult. Budget an hour and a half including the museum, and go early: the site is exposed, and in July and August the midday heat is the limiting factor, not the opening hours.</p>
+
+      <h2 class="mt-8 mb-3">Free highlights: F&aacute;tima, &Oacute;bidos, Nazar&eacute; and the coast</h2>
+      <p><strong>F&aacute;tima</strong> is free to enter and open every day; the two days when it is genuinely crowded are <strong>13 May</strong> and <strong>13 October</strong>, the big pilgrimages. Outside those dates it is one of the calmest large sites in the country &mdash; see our <a href="/blog/fatima-day-trip-from-pombal/" class="text-terracotta-500 hover:text-terracotta-600 underline">half-day F&aacute;tima plan</a> for timing.</p>
+      <p><strong>&Oacute;bidos</strong> charges nothing to walk around inside the walls, and in winter it adds a reason to arrive with a fixed time in mind: <strong>&Oacute;bidos Vila Natal</strong> runs from <strong>27 November 2026 to 3 January 2027</strong>, with a general ticket at <strong>&euro;12</strong> and children&rsquo;s tickets at <strong>&euro;8</strong>, closed on <strong>25 December and 1 January</strong>. If you are in the region this month that is the one date-sensitive stop on this list; the <a href="/blog/obidos-nazare-alcobaca-day-trip-pombal/" class="text-terracotta-500 hover:text-terracotta-600 underline">Óbidos&ndash;Nazar&eacute;&ndash;Alcoba&ccedil;a loop</a> is the efficient way to combine it with the coast.</p>
+      <p><strong>Nazar&eacute;</strong> costs nothing either: park at S&iacute;tio, look over the bay from the promontory by the sanctuary, and take the funicular or the road down. From October to March, Praia do Norte is where the giant waves happen &mdash; a spectacle, not a swimming beach. For water you can actually swim in, the Atlantic beaches 38&ndash;46 minutes west of the house are a better bet; details in our <a href="/blog/beaches-near-pombal-osso-da-baleia-praia-do-urso/" class="text-terracotta-500 hover:text-terracotta-600 underline">beaches near Pombal</a> guide.</p>
+
+      <h2 class="mt-8 mb-3">How to combine them without spending the day in the car</h2>
+      <p>Central Portugal&rsquo;s highlights cluster geographically, which is what makes a short stay work:</p>
+      <ul class="list-disc pl-6 space-y-2">
+        <li><strong>The monastery triangle:</strong> Tomar &rarr; Batalha (about 44 km, 42 min) &rarr; Alcoba&ccedil;a (about 21 km, 25 min). Three UNESCO sites in one loop, roughly 174 km from the house and back.</li>
+        <li><strong>Coimbra plus Rome:</strong> Coimbra in the morning, Con&iacute;mbriga 17 km and 21 minutes away in the afternoon, then 38 km back to Abiul. Under 120 km in total.</li>
+        <li><strong>The coast:</strong> Nazar&eacute; and &Oacute;bidos are 40 km and 32 minutes apart, with Alcoba&ccedil;a on the way home. This is the longest day of the three.</li>
+        <li><strong>A short afternoon:</strong> the castle at Leiria (36 km, 41 min) or the beach at Osso da Baleia (43 km, 38 min) &mdash; both are half-day trips you can decide on after breakfast.</li>
+      </ul>
+      <p>If you only have one day, do the monastery triangle: it is the densest concentration of protected heritage in Portugal and the driving between the three is short. If you are travelling with children, Coimbra with Con&iacute;mbriga in the afternoon usually works better than the coast, where the surf limits swimming.</p>
+
+      <h2 class="mt-8 mb-3">December light, quiet, and what changes in summer</h2>
+      <p>On 16 December the sun rises over Abiul at <strong>07:48</strong> and sets at <strong>17:10</strong> (Open-Meteo) &mdash; around nine and a half hours of daylight. That means leaving by 09:00 if you want two sites with a lunch in between, and planning your last stop before 15:30. The compensation is that December and January are the quietest months on this circuit: no queues at the monasteries, and parking in Tomar, Batalha and &Oacute;bidos is straightforward. From July to August, book the Coimbra library slot and the popular monasteries in advance and leave at 08:00. For the rest of the season, see <a href="/blog/winter-central-portugal-december-february/" class="text-terracotta-500 hover:text-terracotta-600 underline">what winter here is really like</a> and the <a href="/blog/autumn-central-portugal-september-october/" class="text-terracotta-500 hover:text-terracotta-600 underline">September&ndash;October shoulder season</a>.</p>
+
+      <h2 class="mt-8 mb-3">Why Pombal is a practical base for all twelve</h2>
+      <p>Pombal sits where the A1 meets the IC2, 11 minutes and 10.6 km from Abiul, which is why the 90-minute circle reaches this much. From a base in Coimbra you would lose an hour on Tomar and Batalha; from Nazar&eacute; you would lose it on Con&iacute;mbriga. From the house, all twelve are day trips with no ferry, no toll-heavy detour and no need to book anything except the Coimbra library. The <a href="/guide/central-portugal/" class="text-terracotta-500 hover:text-terracotta-600 underline">Central Portugal guide</a> and our <a href="/day-trips/" class="text-terracotta-500 hover:text-terracotta-600 underline">day-trips page</a> have the full list by theme, and the <a href="/guide/pombal/" class="text-terracotta-500 hover:text-terracotta-600 underline">Pombal guide</a> covers what to do on the days you stay closer to home.</p>
+    </div>
+
+    <div class="mt-8 p-6 bg-stone-100">
+      <p class="text-sm text-muted italic font-body">Sources: Museus e Monumentos de Portugal &mdash; official bilheteira for Convento de Cristo (open daily 09:00&ndash;17:30, &euro;15 / &euro;15.92 with booking fee), Mosteiro da Batalha (adult &euro;15, senior 65+ and youth 13&ndash;24 &euro;7.50, family 50%; hours 16 Oct&ndash;31 Mar 09:00&ndash;18:00 and 1 Apr&ndash;15 Oct 09:00&ndash;18:30), Mosteiro de Alcoba&ccedil;a (winter 1 Nov&ndash;31 Mar 09:00&ndash;17:30, last entry 17:00; summer 1 Apr&ndash;31 Oct 09:00&ndash;18:30, last entry 18:00), and combined tickets &ldquo;Batalha e Tomar&rdquo; from &euro;12.50 and &ldquo;Rota Patrim&oacute;nio Mundial 4&rdquo; from &euro;25, all checked 16 December 2026; Con&iacute;mbriga official site (10:00&ndash;18:00, ticket office closes 17:15, &euro;10 per adult); UNESCO World Heritage Centre (Tomar 1983, Batalha 1983, Alcoba&ccedil;a 1989, University of Coimbra 2013); &Oacute;bidos Vila Natal organisation (27 Nov 2026&ndash;3 Jan 2027, &euro;12 adult, &euro;8 child, closed 25 Dec and 1 Jan); Open-Meteo (sunrise 07:48, sunset 17:10, Abiul, 16 December 2026). Road distances and drive times computed with OpenStreetMap/OSRM from Abiul, 16 December 2026. Opening hours, prices and festival dates change &mdash; confirm before you travel.</p>
+    </div>
+  </article>
+
+  <CTASection
+    title="One base, twelve highlights"
+    subtitle="Casa dos Duques in Abiul — 11 minutes from the A1, inside a 90-minute circle around Central Portugal"
+    primaryCta={{ label: 'Check availability', href: '/booking/' }}
+    variant="terracotta"
+  />
+</BaseLayout>
