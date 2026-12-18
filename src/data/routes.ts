@@ -63,7 +63,8 @@ export type RouteKey =
   | 'blogCoimbraJourneeFr'
   | 'blogCountrysideCoimbra'
   | 'blogMosteiroBatalha'
-  | 'blogCentralPortugalHighlights';
+  | 'blogCentralPortugalHighlights'
+  | 'blogNazareVaguesFr';
 
 export const LOCALE_CODES: LocaleCode[] = ['en', 'pt', 'nl', 'fr'];
 
@@ -318,6 +319,9 @@ export const ROUTE_GROUPS: Record<RouteKey, Partial<Record<LocaleCode, string>>>
   },
   blogMosteiroBatalha: {
     pt: '/pt/blog/mosteiro-da-batalha-desde-pombal/',
+  },
+  blogNazareVaguesFr: {
+    fr: '/fr/blog/nazare-vagues-geantes-hiver-depuis-pombal/',
   },
   blogCentralPortugalHighlights: {
     en: '/blog/central-portugal-highlights-from-pombal/',
