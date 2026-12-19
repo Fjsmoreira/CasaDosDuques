@@ -17,10 +17,10 @@
   "dependencies": {
     "@astrojs/react": "5.0.7",
     "@tailwindcss/postcss": "4.3.0",
-    "astro": "6.4.6",
+    "astro": "^7.5.2",
     "dotenv": "^17.2.0",
     "express": "^5.1.0",
-    "nodemailer": "^7.0.7",
+    "nodemailer": "^10.6.8",
     "react": "19.1.0",
     "react-dom": "19.1.0",
     "tailwindcss": "4.3.0"
