@@ -1,0 +1,123 @@
+---
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import CTASection from '../../../components/CTASection.astro';
+
+const canonicalUrl = 'https://casadosduques.pt/pt/blog/trilhos-em-pombal-percursos-pedestres-serra-de-sico/';
+const schema = {
+  '@context': 'https://schema.org',
+  '@graph': [
+    {
+      '@type': 'Article',
+      headline: 'Trilhos em Pombal: os seis percursos pedestres do concelho',
+      description: 'O Município de Pombal tem seis percursos pedestres marcados, de 4,5 a 22 km, todos circulares. O mais próximo, o PR3 – Trilho Pombal Natura, começa a 10,8 km e 11 minutos da Casa dos Duques, em Abiul. Extensões, duração, dificuldade e o que esperar no inverno.',
+      author: { '@type': 'Person', name: 'Casa dos Duques' },
+      datePublished: '2026-12-21',
+      dateModified: '2026-12-21',
+      image: 'https://casadosduques.pt/images/airbnb/2f21c46e-f9c5-41eb-9b22-264e8158eb9b.jpeg',
+      publisher: { '@type': 'Organization', name: 'Casa dos Duques' },
+      mainEntityOfPage: { '@type': 'WebPage', '@id': canonicalUrl },
+    },
+    {
+      '@type': 'BreadcrumbList',
+      itemListElement: [
+        { '@type': 'ListItem', position: 1, name: 'Início', item: 'https://casadosduques.pt/pt/' },
+        { '@type': 'ListItem', position: 2, name: 'Blogue', item: 'https://casadosduques.pt/pt/blog/' },
+        { '@type': 'ListItem', position: 3, name: 'Trilhos em Pombal', item: canonicalUrl },
+      ],
+    },
+  ],
+};
+---
+<BaseLayout
+  title="Trilhos em Pombal: 6 percursos pedestres da Serra de Sicó"
+  description="Seis trilhos marcados no concelho de Pombal, de 4,5 a 22 km: extensão, duração, dificuldade e distância desde Abiul. O mais perto começa a 10,8 km e 11 min."
+  canonical="/pt/blog/trilhos-em-pombal-percursos-pedestres-serra-de-sico/"
+  locale="pt"
+  schema={schema}
+>
+  <article class="max-w-3xl mx-auto px-4 py-12">
+    <div class="mb-8">
+      <div class="flex items-center gap-2 text-sm text-muted font-body mb-4">
+        <span class="bg-stone-100 text-wood-700 px-3 py-1">Caminhadas</span>
+        <span>Dezembro 2026</span>
+        <span>&middot; 7 min de leitura</span>
+      </div>
+      <h1 class="leading-tight mb-4">Trilhos em Pombal: os seis percursos pedestres do concelho</h1>
+      <p class="text-lg text-muted font-body">O trilho oficial mais próximo da Casa dos Duques, em Abiul, começa a <strong>10,8 km</strong> e <strong>11 minutos</strong> de carro: é o <strong>PR3 &ndash; Trilho Pombal Natura</strong>, <strong>17,8 km</strong> em circuito, com partida e chegada junto ao Castelo de Pombal. O concelho tem <strong>seis percursos pedestres</strong> marcados, entre <strong>4,5 e 22 km</strong> &mdash; todos circulares, sinalizados e de acesso livre &mdash;, e em dezembro e janeiro são a melhor forma de ver a Serra de Sicó: o dia é curto, mas a serra está verde, vazia e com a temperatura certa para caminhar.</p>
+    </div>
+
+    <div class="text-muted leading-relaxed space-y-4 font-body">
+      <h2 class="mt-8 mb-3">Os seis trilhos do concelho, em números</h2>
+      <p>Os percursos são da responsabilidade do <strong>Município de Pombal</strong>, que publica ficha, folheto e ficheiros GPX/KML de cada um. As distâncias e os tempos de carro abaixo foram calculados com OpenStreetMap/OSRM a partir de Abiul, no ponto de partida de cada trilho.</p>
+      <div class="overflow-x-auto my-4">
+        <table class="w-full text-sm border-collapse">
+          <thead>
+            <tr class="bg-stone-100 text-left">
+              <th class="p-2 border border-stone-200">Trilho</th>
+              <th class="p-2 border border-stone-200">Extensão</th>
+              <th class="p-2 border border-stone-200">Duração</th>
+              <th class="p-2 border border-stone-200">Dificuldade</th>
+              <th class="p-2 border border-stone-200">Desde Abiul</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td class="p-2 border border-stone-200">PR3 &ndash; Pombal Natura</td><td class="p-2 border border-stone-200">17,8 km</td><td class="p-2 border border-stone-200">&mdash;</td><td class="p-2 border border-stone-200">&mdash;</td><td class="p-2 border border-stone-200">10,8 km &middot; 11 min</td></tr>
+            <tr><td class="p-2 border border-stone-200">Trilho do Picoto</td><td class="p-2 border border-stone-200">4,5 km</td><td class="p-2 border border-stone-200">2h30</td><td class="p-2 border border-stone-200">Médio</td><td class="p-2 border border-stone-200">12,5 km &middot; 16 min</td></tr>
+            <tr><td class="p-2 border border-stone-200">PR2 &ndash; Trilho das Duas Aldeias</td><td class="p-2 border border-stone-200">14,5 km</td><td class="p-2 border border-stone-200">&mdash;</td><td class="p-2 border border-stone-200">&mdash;</td><td class="p-2 border border-stone-200">16,6 km &middot; 18 min</td></tr>
+            <tr><td class="p-2 border border-stone-200">PR4 &ndash; Rota das Fontes (Meirinhas)</td><td class="p-2 border border-stone-200">9,2 km</td><td class="p-2 border border-stone-200">2h40</td><td class="p-2 border border-stone-200">Médio</td><td class="p-2 border border-stone-200">19,3 km &middot; 23 min</td></tr>
+            <tr><td class="p-2 border border-stone-200">PR1 &ndash; Trilho dos Poios</td><td class="p-2 border border-stone-200">8,2 km (variante 3,35 km)</td><td class="p-2 border border-stone-200">&mdash;</td><td class="p-2 border border-stone-200">&mdash;</td><td class="p-2 border border-stone-200">22,5 km &middot; 26 min</td></tr>
+            <tr><td class="p-2 border border-stone-200">PR5 &ndash; Caminhos do Oeste</td><td class="p-2 border border-stone-200">22 km</td><td class="p-2 border border-stone-200">6h25</td><td class="p-2 border border-stone-200">Difícil</td><td class="p-2 border border-stone-200">30,1 km &middot; 30 min</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>Onde a tabela tem &mdash;, a ficha oficial do Município não publica esse dado. Todos os percursos são de <strong>pequena rota (PR)</strong>, circulares, e os que têm classificação de dificuldade são médios (PR4 e Picoto) ou difíceis (PR5) na escala da Federação de Campismo e Montanhismo de Portugal.</p>
+
+      <h2 class="mt-8 mb-3">PR3 &ndash; Trilho Pombal Natura: o mais perto de casa</h2>
+      <p>É o trilho a escolher quando só há uma manhã livre. São <strong>17,8 km</strong> em circuito, com início e fim nas imediações do <strong>Castelo de Pombal</strong> &mdash; monumento nacional edificado no século XII por <strong>D. Gualdim Pais</strong>, mestre da Ordem do Templo &mdash; e o percurso desenha-se sobre a paisagem cársica em volta da cidade. Ao longo do caminho aparecem <strong>pinheiro-manso, carvalho-cerquinho e medronheiros</strong>, e na primavera as <strong>orquídeas silvestres</strong> que a ficha municipal destaca; no inverno, o que se nota é o verde depois da chuva e o chão de calcário.</p>
+      <p>Com <strong>10,8 km e 11 minutos</strong> de carro desde Abiul, é possível sair às 9h, caminhar com calma e estar de volta para o almoço. São quase 18 km, por isso conte com uma manhã inteira, não com um passeio de duas horas &mdash; e reserve 15 minutos para o castelo, que está no início e no fim do trilho.</p>
+
+      <h2 class="mt-8 mb-3">PR1 &ndash; Trilho dos Poios: o canhão fluviocársico</h2>
+      <p>Se há um trilho que justifica o desvio, é este. O <strong>PR1 &ndash; Trilho dos Poios</strong> tem <strong>8,2 km</strong>, com uma variante que encurta o itinerário para <strong>3,35 km</strong>, e passa pela aldeia de <strong>Poios</strong>. O nome vem do motivo principal: o <strong>Canhão Fluviocársico do Vale do Poio Novo</strong>, que a Câmara Municipal descreve como <strong>um dos maiores canhões fluviocársicos do país</strong> &mdash; um vale profundo, de encostas escarpadas e abrigos rochosos, onde a vegetação é esparsa, como manda este habitat.</p>
+      <p>O caminho faz-se sobretudo por caminhos rurais, entre matagal mediterrânico, campos agrícolas, olivais antigos e pequenas manchas de pinhal. É o mais focado na natureza dos seis, e há dias de inverno em que não se cruza ninguém. Do carro, são <strong>22,5 km e 26 minutos</strong> desde Abiul. A variante de 3,35 km resolve uma tarde curta de dezembro, quando o sol se põe por volta das 17h15.</p>
+      <p>No início da estação de Vale de Poios há um painel com o mapa do percurso, e a rede de <strong>Estações da Biodiversidade</strong>, coordenada pela Tagis, associa a este vale um percurso de <strong>cerca de 1 km</strong> pensado para observar plantas e animais. É a opção certa para quem caminha com crianças pequenas.</p>
+
+      <h2 class="mt-8 mb-3">PR4 &ndash; Rota das Fontes (Meirinhas): cinco fontes e um lagar</h2>
+      <p>Começa na <strong>Igreja Paroquial das Meirinhas</strong> e pode ser feito em ambos os sentidos. São <strong>9,2 km</strong>, <strong>2h40</strong> de duração estimada, grau <strong>médio</strong>, aconselhado durante todo o ano. O trilho divide-se entre as ruas da aldeia, o campo e a floresta, e passa por <strong>cinco fontes</strong> que lhe dão o nome: Fonte do Monte, Fonte do Castanhal, Fonte da Hortinha, Fonte do Vale das Figueiras e Fonte do Palão.</p>
+      <p>Pelo caminho passa-se por onde funcionou um <strong>lagar de azeite</strong> &mdash; cuja história está contada no percurso &mdash;, pela margem do <strong>rio Cabrunca</strong> e por caminhos dentro da floresta, como o trilho do Vício e o do Forno. Há <strong>três parques de merendas</strong>, e no do Palão a plantação é feita exclusivamente de citrinos. Fica a <strong>19,3 km e 23 minutos</strong> de Abiul.</p>
+
+      <h2 class="mt-8 mb-3">Trilho do Picoto: 4,5 km em São Simão de Litém</h2>
+      <p>O mais curto dos percursos do concelho, marcado segundo as normas da <strong>Federação de Campismo e Montanhismo de Portugal</strong>: <strong>4,5 km</strong> circulares, <strong>2h30</strong>, grau <strong>médio</strong>, todo o ano. É a caminhada de fim de tarde &mdash; a junta de freguesia de São Simão de Litém é o contacto útil para informação local &mdash; e fica a <strong>12,5 km e 16 minutos</strong> da casa.</p>
+
+      <h2 class="mt-8 mb-3">PR2 &ndash; Trilho das Duas Aldeias e PR5 &ndash; Caminhos do Oeste</h2>
+      <p>Estes dois pedem mais pernas. O <strong>PR2 &ndash; Trilho das Duas Aldeias</strong> faz a ligação entre as aldeias serranas de <strong>Pousadas Vedras e Ereiras</strong> ao longo de <strong>14,5 km</strong> em circuito, juntando a paisagem natural de Sicó à paisagem rural: arquitetura vernácula, património religioso, saberes e tradições locais. Parte-se de Pousadas Vedras, a <strong>16,6 km e 18 minutos</strong> &mdash; ou de Ereiras, a 11,4 km e 14 minutos.</p>
+      <p>O <strong>PR5 &ndash; Caminhos do Oeste</strong> é o mais longo e o mais exigente: <strong>22 km</strong> circulares, cerca de <strong>6h25</strong> e grau <strong>difícil</strong>, com <strong>seis variantes</strong> que permitem encurtar o dia. Liga pontos de interesse das freguesias da <strong>Guia, Ilha e Mata Mourisca</strong>, a oeste do concelho &mdash; a cerca de 30 km e 30 minutos de Abiul, na zona da Guia.</p>
+
+      <h2 class="mt-8 mb-3">Dois trilhos fora do concelho, a menos de uma hora</h2>
+      <p>Se a caminhada for o programa do dia, vale a pena olhar para fora do concelho de Pombal. A <strong>PR4 &ndash; Rota da Nascente do Rio Lis</strong>, em <strong>Cortes</strong> (concelho de Leiria), é um circular de <strong>9,2 km</strong>, esforço moderado, <strong>3h40</strong> estimadas e <strong>+490 / -490 m</strong> de desnível, com início na Igreja das Fontes. Sobe ao <strong>Alto da Maunça</strong>, a <strong>435 m</strong>, de onde se avista Leiria e, em dias de boa visibilidade, as ilhas das Berlengas; passa pela nascente do rio Lis, pelo vale entre a Serra da Maunça e a Serra da Senhora do Monte. Fica a <strong>51,3 km e 42 minutos</strong> de Abiul. A página oficial recomenda GPS ou smartphone, porque a sinalização existe mas nem sempre é suficiente, e avisa de movimentações de terras e trabalhos florestais junto ao percurso até 22 de março &mdash; confirme o estado do caminho antes de sair.</p>
+      <p>Mais perto ainda, as <a href="/pt/blog/aldeias-xisto-casal-sao-simao-passadico-fragas/" class="text-terracotta-500 hover:text-terracotta-600 underline">Fragas de São Simão e o passadiço sobre o Zêzere</a> ficam a cerca de 28 km e 24 minutos, e já lhes dedicámos um artigo próprio, com a aldeia do xisto e a praia fluvial.</p>
+
+      <h2 class="mt-8 mb-3">Porque é que o inverno é a melhor altura &mdash; e o que ter em conta</h2>
+      <p>De junho a setembro a calçada de Sicó aquece depressa; em dezembro e janeiro a serra está outra: verde depois das primeiras chuvas, silenciosa, com o calcário a desenhar o horizonte. O que muda é o planeamento.</p>
+      <ul class="list-disc pl-6 space-y-2">
+        <li><strong>Dia curto.</strong> O sol põe-se por volta das 17h15&ndash;17h30. Escolha trilhos até 9 km &mdash; o Picoto (4,5 km), o PR1 (8,2 km, ou a variante de 3,35 km) ou o PR4 &mdash; e comece de manhã.</li>
+        <li><strong>Calcário molhado.</strong> As rochas de Sicó escorregam com chuva; leve sapatos com sola de borracha e evite as zonas de lajes inclinadas depois de um dia de água.</li>
+        <li><strong>Água e comida.</strong> Nenhum destes percursos tem cafés a meio; os parques de merendas do PR4 são a exceção, e mesmo assim é para levar de casa.</li>
+        <li><strong>Ficheiros offline.</strong> As fichas do Município têm folheto e, em vários casos, GPX e KML: leve o percurso descarregado, sobretudo no PR1 e no PR5.</li>
+        <li><strong>Regras da serra.</strong> O folheto oficial pede que se siga apenas o trilho sinalizado, não se danifique a flora, não se colham amostras de plantas ou rochas, não se faça lume e não se deixe lixo. Emergência: 112.</li>
+      </ul>
+      <p>No fim, o melhor da Serra de Sicó é o que vem depois: em Abiul, a casa tem jardim, churrasqueira e <a href="/pt/comodidades/" class="text-terracotta-500 hover:text-terracotta-600 underline">lareira para as noites mais frescas</a>. Caminha-se de manhã, almoça-se em Pombal &mdash; o nosso artigo sobre <a href="/pt/blog/melhores-restaurantes-pombal-portugal/" class="text-terracotta-500 hover:text-terracotta-600 underline">os melhores restaurantes de Pombal</a> dá as moradas &mdash; e à tarde ainda dá para o <a href="/pt/guia/pombal/" class="text-terracotta-500 hover:text-terracotta-600 underline">guia de Pombal</a> ou para o <a href="/pt/blog/conimbriga-ruinas-romanas-desde-pombal/" class="text-terracotta-500 hover:text-terracotta-600 underline">Conímbriga</a>, a 44 km e 39 minutos.</p>
+      <p>Para enquadrar a região, veja o <a href="/pt/guia/abiul/" class="text-terracotta-500 hover:text-terracotta-600 underline">guia de Abiul</a>, os <a href="/pt/passeios/" class="text-terracotta-500 hover:text-terracotta-600 underline">passeios a partir de Pombal</a> e o <a href="/pt/o-que-fazer/" class="text-terracotta-500 hover:text-terracotta-600 underline">o que fazer na região</a> &mdash; e, para vários dias de caminhada com Abiul como base, veja como <a href="/pt/reserva/" class="text-terracotta-500 hover:text-terracotta-600 underline">reservar a Casa dos Duques</a>.</p>
+    </div>
+
+    <div class="mt-8 p-6 bg-stone-100">
+      <p class="text-sm text-muted italic font-body">Fontes: Município de Pombal &mdash; &ldquo;Percursos Pedestres&rdquo;, secção Percursos e Rotas (página com conteúdo atualizado a 8 de outubro de 2026), fichas PR2 &ndash; Trilho das Duas Aldeias (14,5 km, Pousadas Vedras&ndash;Ereiras), PR3 &ndash; Trilho Pombal Natura (17,8 km, início e fim junto ao Castelo de Pombal, século XII, D. Gualdim Pais), PR4 &ndash; Rota das Fontes (9,2 km, 2h40, grau médio, todo o ano, início na Igreja Paroquial das Meirinhas, cinco fontes, lagar de azeite, rio Cabrunca, três parques de merendas), PR5 &ndash; Caminhos do Oeste (22 km, 6h25, difícil, seis variantes, freguesias da Guia, Ilha e Mata Mourisca) e Trilho do Picoto (4,5 km, 2h30, médio, todo o ano, São Simão de Litém); folheto oficial PR1 &ndash; Trilho dos Poios (8,2 km, variante de 3,35 km, Canhão Fluviocársico do Vale do Poio Novo, aldeia de Poios) e respetivo GPX; Tagis &mdash; Rede EBIO, folheto da Estação da Biodiversidade de Vale de Poios (cerca de 1 km, painel inicial com mapa). Visite Leiria &mdash; PR4 Rota da Nascente do Rio Lis (9,2 km, circular, moderado, 3h40, +490/-490 m, início Igreja das Fontes, Cortes, Alto da Maunça a 435 m, GPS recomendado, aviso de trabalhos florestais junto ao percurso até 22 de março), consultado a 21/12/2026. Distâncias e tempos de carro calculados por estrada com OpenStreetMap/OSRM a 21/12/2026 a partir de Abiul (39,8726; -8,5386). Confirme sempre sinalização, estado dos caminhos e condições meteorológicas antes de partir.</p>
+    </div>
+  </article>
+
+  <CTASection
+    title="Uma base tranquila a 11 minutos do PR3"
+    subtitle="Jardim, piscina e lareira, com a Serra de Sicó à porta, em Abiul"
+    primaryCta={{ label: 'Reservar', href: '/pt/reserva/' }}
+    variant="terracotta"
+  />
+</BaseLayout>

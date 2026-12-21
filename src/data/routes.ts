@@ -64,6 +64,7 @@ export type RouteKey =
   | 'blogCountrysideCoimbra'
   | 'blogMosteiroBatalha'
   | 'blogCentralPortugalHighlights'
+  | 'blogTrilhosPombal'
   | 'blogNazareVaguesFr';
 
 export const LOCALE_CODES: LocaleCode[] = ['en', 'pt', 'nl', 'fr'];
@@ -325,6 +326,9 @@ export const ROUTE_GROUPS: Record<RouteKey, Partial<Record<LocaleCode, string>>>
   },
   blogCentralPortugalHighlights: {
     en: '/blog/central-portugal-highlights-from-pombal/',
+  },
+  blogTrilhosPombal: {
+    pt: '/pt/blog/trilhos-em-pombal-percursos-pedestres-serra-de-sico/',
   },
 };
 
