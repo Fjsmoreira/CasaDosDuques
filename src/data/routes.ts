@@ -65,7 +65,8 @@ export type RouteKey =
   | 'blogMosteiroBatalha'
   | 'blogCentralPortugalHighlights'
   | 'blogTrilhosPombal'
-  | 'blogNazareVaguesFr';
+  | 'blogNazareVaguesFr'
+  | 'blogZwembadZomer';
 
 export const LOCALE_CODES: LocaleCode[] = ['en', 'pt', 'nl', 'fr'];
 
@@ -329,6 +330,9 @@ export const ROUTE_GROUPS: Record<RouteKey, Partial<Record<LocaleCode, string>>>
   },
   blogTrilhosPombal: {
     pt: '/pt/blog/trilhos-em-pombal-percursos-pedestres-serra-de-sico/',
+  },
+  blogZwembadZomer: {
+    nl: '/nl/blog/vakantiehuis-portugal-met-zwembad-zomer/',
   },
 };
 

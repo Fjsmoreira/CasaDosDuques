@@ -1,0 +1,98 @@
+---
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import CTASection from '../../../components/CTASection.astro';
+
+const canonicalUrl = 'https://casadosduques.pt/nl/blog/vakantiehuis-portugal-met-zwembad-zomer/';
+const schema = {
+  '@context': 'https://schema.org',
+  '@graph': [
+    {
+      '@type': 'Article',
+      headline: 'Vakantiehuis met zwembad in centraal Portugal: het zwemseizoen van mei tot september',
+      description: 'Het zwembad van Casa dos Duques in Abiul is 8 meter lang en open van mei tot en met september. Wat je per maand kunt verwachten (juli 27,9 °C, augustus 28,7 °C), hoe ver de zee is (42,8 km / 38 min) en wanneer je het best boekt.',
+      author: { '@type': 'Person', name: 'Casa dos Duques' },
+      datePublished: '2026-12-23',
+      dateModified: '2026-12-23',
+      image: 'https://casadosduques.pt/images/pool-1.jpg',
+      publisher: { '@type': 'Organization', name: 'Casa dos Duques' },
+      mainEntityOfPage: { '@type': 'WebPage', '@id': canonicalUrl },
+    },
+    {
+      '@type': 'BreadcrumbList',
+      itemListElement: [
+        { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://casadosduques.pt/nl/' },
+        { '@type': 'ListItem', position: 2, name: 'Blog', item: 'https://casadosduques.pt/nl/blog/' },
+        { '@type': 'ListItem', position: 3, name: 'Vakantiehuis met zwembad in centraal Portugal', item: canonicalUrl },
+      ],
+    },
+  ],
+};
+---
+
+<BaseLayout
+  title="Vakantiehuis met zwembad in centraal Portugal: mei tot september — Casa dos Duques"
+  description="Zwembad van 8 meter, open van mei tot en met september, in een tuin van 450 m². Klimaatdata per maand voor Abiul (juli 27,9 °C, augustus 28,7 °C), de zee op 42,8 km / 38 min en de beste weken om te boeken."
+  canonical="/nl/blog/vakantiehuis-portugal-met-zwembad-zomer/"
+  locale="nl"
+  schema={schema}
+>
+  <article class="max-w-3xl mx-auto px-4 py-12">
+    <div class="mb-8">
+      <div class="flex items-center gap-2 text-sm text-muted font-body mb-4">
+        <span class="bg-stone-100 text-wood-700 px-3 py-1">Zwembad &amp; zomer</span>
+        <span>December 2026</span>
+        <span>&middot; 7 min lezen</span>
+      </div>
+      <h1 class="leading-tight mb-4">Vakantiehuis met zwembad in centraal Portugal: het zwemseizoen van mei tot september</h1>
+      <p class="text-lg text-muted font-body">Bij <a href="/nl/" class="text-terracotta-500 hover:text-terracotta-600 underline">Casa dos Duques</a> in Abiul (gemeente Pombal) staat een <strong>zwembad van 8 meter</strong> in een tuin van <strong>450 m&sup2;</strong>. Het bad is open van <strong>mei tot en met september</strong>, afhankelijk van het weer. De Atlantische Oceaan begint bij <strong>Praia do Osso da Baleia, 42,8 km en 38 minuten</strong> rijden, het dichtstbijzijnde rivierstrand is <strong>Praia Fluvial do Agroal, 27,3 km en 34 minuten</strong>. In juli en augustus ligt de gemiddelde dagmaximum in deze regio op <strong>27,9 en 28,7 &deg;C</strong>, met ongeveer 8 tot 10 dagen boven de 30 &deg;C per maand. Wie de zomer wil vastleggen, doet dat in Nederland en Belgi&euml; meestal tussen januari en maart &mdash; en dan is de vraag welke weken je kiest.</p>
+    </div>
+
+    <div class="text-muted leading-relaxed space-y-4 font-body">
+      <h2 class="mt-8 mb-3">Het zwemseizoen, maand per maand</h2>
+      <p>Onderstaande cijfers zijn gemiddelden over tien jaar (2015&ndash;2024) voor het punt bij Abiul, uit de Open-Meteo-heranalyse. Het zijn dagmaxima en -minima in &deg;C, de neerslag per maand en het gemiddeld aantal dagen met 30 &deg;C of meer.</p>
+      <ul class="list-disc pl-6 space-y-2">
+        <li><strong>Mei</strong> &mdash; 22,2 / 12,0 &deg;C, 65 mm regen, 1,5 dag boven 30 &deg;C. Het bad gaat open, maar een warme middag is in mei nog geen zekerheid. Meestal de eerste écht bruikbare zwemweek.</li>
+        <li><strong>Juni</strong> &mdash; 24,5 / 14,1 &deg;C, 52 mm, 4,1 dagen boven 30 &deg;C. De beste verhouding van de zomer: aangenaam weer, het strand nog rustig en de avonden lang (zonsondergang rond 21 uur).</li>
+        <li><strong>Juli</strong> &mdash; 27,9 / 15,9 &deg;C, 9 mm, 8,6 dagen boven 30 &deg;C, waarvan 2,4 boven 35 &deg;C. Droog, heet rond het middaguur, koel genoeg om te slapen.</li>
+        <li><strong>Augustus</strong> &mdash; 28,7 / 16,0 &deg;C, 6 mm, 10,4 dagen boven 30 &deg;C. De warmste en droogste maand van het jaar.</li>
+        <li><strong>September</strong> &mdash; 26,1 / 15,1 &deg;C, 44 mm, 5,6 dagen boven 30 &deg;C. Nog volop zomerweer in de eerste helft, terwijl de scholen weer beginnen en de kust leegloopt.</li>
+      </ul>
+      <p>Wat opvalt: het binnenland is in de zomer duidelijk warmer dan de kustplaatsen, en juist dat maakt het zwembad in de tuin het verschil. Aan zee waait in juli en augustus de <em>nortada</em>, de harde noordenwind die rond het middaguur opsteekt; in Abiul is het stil en 27 tot 29 graden.</p>
+
+      <h2 class="mt-8 mb-3">Zwembad of oceaan? Je hebt beide</h2>
+      <p>De Atlantische kust bij Pombal is geen Algarve: het water is er <strong>koud</strong>, ook in augustus, en er staan echte stromingen en zware branding. Zwemmen gebeurt daar tussen de vlaggen, bij andere mensen. De oceaan is prachtig voor een ochtend, een strandwandeling of een picknick &mdash; maar niet voor een middag dobberen met kleine kinderen.</p>
+      <p>Daarom werkt de combinatie zo goed. 's Ochtends rijd je naar <a href="/nl/stranden/" class="text-terracotta-500 hover:text-terracotta-600 underline">Praia do Osso da Baleia</a> (42,8 km / 38 min, Blauwe Vlag, houten vlonders, toiletten en een bar in het seizoen) of naar <a href="/nl/blog/zwemmen-bij-pombal-zee-of-rivier-stranden-gezinnen/" class="text-terracotta-500 hover:text-terracotta-600 underline">Praia Fluvial do Agroal</a> (27,3 km / 34 min, zoet water in de rivier de Nab&atilde;o, picknicktafels en grasoevers). 's Middags ben je terug en ligt het bad er voor jou alleen &mdash; zonder parkeerplaats, zonder vlaggen, zonder entreegeld. In <a href="/nl/blog/zwemmen-bij-pombal-zee-of-rivier-stranden-gezinnen/" class="text-terracotta-500 hover:text-terracotta-600 underline">ons overzicht van zes zwemplekken</a> staan alle afstanden en voorzieningen naast elkaar.</p>
+      <p>Figueira da Foz ligt op 59,6 km / 46 minuten en is de veilige keuze buiten de piekmaanden: een stad met een lange boulevard, casino en restaurants die ook in november open zijn.</p>
+
+      <h2 class="mt-8 mb-3">Wat er eerlijk gezegd níet is</h2>
+      <p>Een vakantiehuis kiezen op basis van foto's is riskant, dus hier staat wat je van tevoren moet weten.</p>
+      <ul class="list-disc pl-6 space-y-2">
+        <li><strong>Geen hek of slot om het zwembad.</strong> Kinderen moeten altijd onder toezicht zijn. Voor gezinnen met peuters betekent dat: om de beurt zwemmen of bij de rand blijven zitten.</li>
+        <li><strong>Geen airconditioning.</strong> De muren van het huis zijn dik en houden de kamers van nature koel; in de slaapkamers staan ventilatoren. Bij 35 &deg;C buiten is het binnen dragelijk, maar geen 21 graden.</li>
+        <li><strong>Geen wasmachine of droger.</strong> Handdoeken en beddengoed zijn inbegrepen, maar reken voor een langere vakantie op een extra set of een laundrette in Pombal (10,6 km / 11 min).</li>
+        <li><strong>Geen verwarmd bad.</strong> Het zwembad is een buitenterreinbad dat door de zon wordt opgewarmd; in mei en september is de ochtend frisser dan de middag. Vraag ons gerust naar de watertemperatuur in jouw week.</li>
+      </ul>
+
+      <h2 class="mt-8 mb-3">De beste weken om te boeken</h2>
+      <p>Twee periodes springen eruit. <strong>Half juni tot begin juli</strong>: 24 tot 28 &deg;C, het strand is nog geen rijenstoel, de vluchten zijn goedkoper dan in augustus en het bad is open. En <strong>de eerste twee weken van september</strong>: gemiddeld 26 &deg;C met 5,6 dagen boven 30 &deg;C, maar met de rust van het najaar. Eind juli en heel augustus zijn het heetst (10,4 dagen boven 30 &deg;C) en het drukst aan de kust; wie dan gaat, vertrekt 's ochtends vroeg naar het strand en blijft 's middags in de tuin.</p>
+      <p>De boeking zelf: Nederlandse en Belgische gasten leggen de zomervakantie doorgaans tussen <strong>januari en maart</strong> vast. Casa dos Duques heeft vier slaapkamers, drie badkamers en plaats voor <strong>acht gasten</strong> &mdash; de data voor juli en augustus zijn daardoor als eerste weg. Bekijk de <a href="/nl/voorzieningen/" class="text-terracotta-500 hover:text-terracotta-600 underline">voorzieningen</a> en de <a href="/nl/tuin/" class="text-terracotta-500 hover:text-terracotta-600 underline">fotogalerij van tuin en zwembad</a>, en vraag via de <a href="/nl/boeking/" class="text-terracotta-500 hover:text-terracotta-600 underline">boekingspagina</a> naar actuele tarieven en beschikbaarheid.</p>
+
+      <h2 class="mt-8 mb-3">Een warme dag in Abiul, van 7 tot 22 uur</h2>
+      <p>Ontbijt buiten op het terras, dan de auto in voor een ochtend aan het water &mdash; de oceaan bij Osso da Baleia of de rivier bij Agroal. Tussen de middag terug naar het huis, lunchen in de schaduw en het bad in. Tegen de avond is het in het binnenland snel aangenaam; de barbecue staat op het terras en de avonden zijn lang. Voor regen hoef je in juli en augustus niet bang te zijn: gemiddeld 6 tot 9 millimeter in de hele maand, tegen 113 mm in december.</p>
+      <p>Wil je meer uit de regio halen, dan staan de kloosters van Tomar en Batalha, Coimbra en de Romeinse ru&iuml;nes van Con&iacute;mbriga allemaal binnen een uur in onze <a href="/nl/daguitstapjes/" class="text-terracotta-500 hover:text-terracotta-600 underline">daguitstappen</a>, en de <a href="/nl/blog/centraal-portugal-3-dagen-hoogtepunten-vanuit-pombal/" class="text-terracotta-500 hover:text-terracotta-600 underline">driedaagse route langs negen hoogtepunten</a> helpt je plannen. Een huurauto is onmisbaar: het strand is 38 minuten rijden en Pombal, met de supermarkten en het dagelijkse leven, ligt op 10,6 km / 11 minuten.</p>
+
+      <p>Casa dos Duques is een gelicenseerde accommodatie (AL 128717/AL) met gratis parkeren op het terrein, gratis WiFi, een volledig uitgeruste keuken, BBQ en een open haard voor de koelere avonden. <a href="/nl/boeking/" class="text-terracotta-500 hover:text-terracotta-600 underline">Vraag je zomerweek aan</a> &mdash; en zet het zwembad alvast op je lijstje.</p>
+    </div>
+
+    <div class="mt-8 p-6 bg-stone-100">
+      <p class="text-sm text-muted italic font-body">Bronnen: klimaatgemiddelden 2015&ndash;2024 voor het punt bij Abiul (Open-Meteo heranalyse); zwembadseizoen en voorzieningen volgens onze eigen accommodatiegegevens; afstanden en rijtijden indicatief via OpenStreetMap/OSRM vanaf Abiul. Controleer altijd de actuele weersverwachting en beschikbaarheid bij vertrek.</p>
+    </div>
+  </article>
+
+  <CTASection
+    title="Zomer met een eigen zwembad in de tuin"
+    subtitle="8 meter zwembad, 450 m² tuin, vier slaapkamers voor acht gasten — open van mei tot september"
+    primaryCta={{ label: 'Boek uw zomerweek', href: '/nl/boeking/' }}
+    variant="terracotta"
+  />
+</BaseLayout>
