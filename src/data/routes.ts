@@ -66,7 +66,8 @@ export type RouteKey =
   | 'blogCentralPortugalHighlights'
   | 'blogTrilhosPombal'
   | 'blogNazareVaguesFr'
-  | 'blogZwembadZomer';
+  | 'blogZwembadZomer'
+  | 'blogVacancesFevrierFr';
 
 export const LOCALE_CODES: LocaleCode[] = ['en', 'pt', 'nl', 'fr'];
 
@@ -333,6 +334,9 @@ export const ROUTE_GROUPS: Record<RouteKey, Partial<Record<LocaleCode, string>>>
   },
   blogZwembadZomer: {
     nl: '/nl/blog/vakantiehuis-portugal-met-zwembad-zomer/',
+  },
+  blogVacancesFevrierFr: {
+    fr: '/fr/blog/vacances-fevrier-2027-centre-portugal-pombal/',
   },
 };
 
